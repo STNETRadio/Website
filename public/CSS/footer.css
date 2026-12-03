@@ -9,6 +9,7 @@ footer {
   flex-shrink: 0;
   overflow: hidden;
   padding: 3rem 1.25rem 0;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
   background-color: var(--bg, Canvas);
   color: var(--ft-muted);
   font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif;
@@ -139,7 +140,7 @@ footer .st-link:hover { color: var(--red, #f00); text-decoration-color: currentC
 }
 @media (max-width: 760px) {
   /* Edge-to-edge on phones: no inset card, border or shadow */
-  footer { padding: 0; }
+  footer { padding: 0 0 env(safe-area-inset-bottom, 0px); }
   .footer-card {
     max-width: none;
     border: 0;

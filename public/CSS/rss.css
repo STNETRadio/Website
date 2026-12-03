@@ -96,7 +96,7 @@ body {
 
 .grid-section {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 4rem;
   align-items: center;
   margin-bottom: 6rem;
@@ -385,3 +385,8 @@ footer {
     flex-direction: column;
   }
 }
+.feed-box input { min-width: 0; }
+.btn-copy { flex-shrink: 0; }
+@media (max-width: 480px) { .feed-box { flex-wrap: wrap; border-radius: 24px; } .feed-box input { flex: 1 1 100%; padding: .8rem 1rem; } .btn-copy { width: 100%; } }
+.btn-solid { max-width: 100%; text-align: center; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .btn-solid { padding: .9rem 1.4rem; font-size: .9rem; } }

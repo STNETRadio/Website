@@ -139,6 +139,8 @@
 
     /* --- Timeline Grid --- */
     .timeline-container {
+      width: 100%;
+      box-sizing: border-box;
       max-width: 1000px;
       margin: 4rem auto;
       padding: 0 2rem;
@@ -166,7 +168,7 @@
     /* The List Grid */
     .region-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 2rem;
       margin-bottom: 4rem;
     }
@@ -190,6 +192,7 @@
     }
 
     .quarter-label {
+      overflow-wrap: anywhere;
       font-family: "Chillax-Variable", sans-serif;
       font-size: 2.5rem;
       font-weight: 700;

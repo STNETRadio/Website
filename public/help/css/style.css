@@ -99,7 +99,7 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   position: fixed; top: 20px; left: 50%; transform: translateX(-50%);
   z-index: 9999;
-  width: auto; max-width: 90%; min-width: 320px;
+  width: max-content; max-width: 94%; min-width: 320px;
   padding: 0.8rem 1.5rem;
   background: var(--glass);
   backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
@@ -116,7 +116,7 @@ h1, h2, h3, h4, h5, h6 {
 .logo { font-size: 1.2rem; font-weight: 700; color: var(--text); letter-spacing: -0.3px; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
 .logo i { display: none; }
 .header-actions { display: none; }
-.nav-links { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: flex-end; align-items: center; }
+.nav-links { display: flex; gap: clamp(0.6rem, 1.6vw, 1rem); flex-wrap: wrap; justify-content: flex-end; align-items: center; }
 .nav-link {
   color: #666; font-weight: 500; font-size: 0.85rem; text-transform: uppercase;
   letter-spacing: 0.3px; position: relative; white-space: nowrap;

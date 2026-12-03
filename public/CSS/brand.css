@@ -54,6 +54,8 @@ body {
   position: relative;
 }
 
+html { overflow-x: clip; }
+
 /* New Floating "Island" Header */
 header {
   font-family: "Chillax-Variable", sans-serif;
@@ -109,9 +111,9 @@ header:hover {
 nav ul {
   display: flex;
   list-style: none;
-  gap: 1rem;
+  gap: clamp(0.6rem, 1.6vw, 1rem);
   margin: 0;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: flex-end;
   align-items: center;
 }

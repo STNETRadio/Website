@@ -69,13 +69,7 @@ body {
     min-height: 100dvh;
     display: flex;
     flex-direction: column;
-    overflow-x: hidden;
-}
-
-/* Thai Font Override for Mobile Menu */
-nav a {
-    font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif;
-    font-weight: 600;
+    overflow-x: clip;
 }
 
 /* Figure & fade */
@@ -177,8 +171,7 @@ figcaption {
         padding: 0
     }
 
-    header,
-    footer {
+    header{
         display: none
     }
 

@@ -31,6 +31,13 @@
             '<h2><a href="' + base + encodeURIComponent(p.slug) + '">' + esc(p.title) + '</a></h2>' +
             '<p>' + esc(p.excerpt || '') + '</p></div></article>';
         }).join('');
+        var cards = listEl.querySelectorAll('.blog-card');
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+          }, { threshold: 0.12 });
+          cards.forEach(function (c) { io.observe(c); });
+        } else { cards.forEach(function (c) { c.classList.add('visible'); }); }
       })
       .catch(function () { listEl.innerHTML = '<p class="blog-empty">' + T.err + '</p>'; });
   }

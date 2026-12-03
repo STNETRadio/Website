@@ -6,6 +6,7 @@
     --surface-highlight: rgba(255, 255, 255, 0.06);
     --text: #ffffff;
     --text-muted: #999999;
+    --subtext: #999999;
     --accent: #ff0000;
     --border: transparent;
     --gap: 40px;
@@ -24,7 +25,7 @@ body {
     color: var(--text);
     font-family: "Inter", "IBM Plex Sans Thai", sans-serif;
     line-height: 1.6;
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
 }
 
@@ -250,4 +251,7 @@ section {
         opacity: 1;
         transform: translateY(0);
     }
+}
+@media (prefers-reduced-motion: reduce) {
+    .fade-in { opacity: 1; transform: none; animation: none; }
 }

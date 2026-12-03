@@ -10,12 +10,8 @@
     <link rel="icon" href="/img/fav.ico" type="image/x-icon" />
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="/CSS/fonts.css">
+    <link rel="stylesheet" href="/CSS/vendor/fontawesome/all.min.css" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
     <style>
@@ -43,7 +39,7 @@
             margin: 0 !important;
             padding: 0 !important;
             min-height: 100dvh !important;
-            overflow-x: hidden !important;
+            overflow-x: clip !important;
         }
     </style>
 
@@ -52,6 +48,7 @@
     <link rel="stylesheet" href="/CSS/footer.css" />
     <link rel="stylesheet" href="/CSS/index.css" />
     <link rel="stylesheet" href="/CSS/podcaster/thank-you.css" />
+<noscript><style>[data-animate],.fade-in-up,.fade-in,.slide-up{opacity:1!important;transform:none!important;animation:none!important}</style></noscript>
 </head>
 
 <body>
@@ -66,10 +63,10 @@
             <ul>
                 <li><a href="/th/">หน้าหลัก</a></li>
                 <li><a href="/th/plus/">SNR+</a></li>
-                <li><a href="/th/podcast/">รายการ</a></li>
-                <li><a href="/th/help/">ช่วยเหลือ</a></li>
-<li><a href="/th/blog/">บล็อก</a></li>
-<li><a href="/podcaster/thank-you.html" class="lang-switch" hreflang="en" lang="en">English</a></li>
+                <li><a href="/th/podcast/" aria-current="page">พอดคาสต์</a></li>
+                <li><a href="/th/help/">ฝ่ายสนับสนุน</a></li>
+                <li><a href="/th/blog/">บล็อก</a></li>
+                <li><a href="/podcaster/thank-you.html" class="lang-switch" hreflang="en" lang="en">English</a></li>
             </ul>
         </nav>
     </header>
@@ -184,6 +181,7 @@
     </script>
     <script src="/JavaScript/viewport-fix.js"></script>
     <script src="/JavaScript/mobile-menu.js"></script>
+<script src="/JavaScript/site-config.js"></script>
 </body>
 
 </html>

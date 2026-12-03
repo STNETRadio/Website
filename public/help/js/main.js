@@ -8,13 +8,6 @@ document.addEventListener('DOMContentLoaded', () => {
         link.classList.toggle('active', target === here);
     });
 
-    const header = document.querySelector('.site-header');
-    if (header) {
-        const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
-        onScroll();
-        window.addEventListener('scroll', onScroll, { passive: true });
-    }
-
     const sidebar = document.querySelector('.sidebar');
     if (sidebar) {
         const btn = document.createElement('button');

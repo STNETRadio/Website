@@ -117,20 +117,6 @@ body {
     margin-top: 2rem;
 }
 
-footer {
-    background-color: var(--background-dark);
-    color: white;
-    text-align: center;
-    padding: 2rem 5%;
-    margin-top: auto;
-}
-
-footer a {
-    color: var(--primary-red);
-    text-decoration: none;
-    margin: 0 0.5rem;
-}
-
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 2.5rem;

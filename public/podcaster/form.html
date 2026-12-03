@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="/CSS/brand.css" />
 
     <!-- Font Awesome 6 Free -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    <link rel="stylesheet" href="/CSS/vendor/fontawesome/all.min.css"
         crossorigin="anonymous">
 
     <style>
@@ -41,7 +41,7 @@
             margin: 0 !important;
             padding: 0 !important;
             min-height: 100dvh !important;
-            overflow-x: hidden !important;
+            overflow-x: clip !important;
         }
     </style>
 
@@ -463,10 +463,10 @@
             <ul>
                 <li><a href="/">Home</a></li>
                 <li><a href="/plus/">SNR+</a></li>
-                <li><a href="/podcast/">Podcasts</a></li>
+                <li><a href="/podcast/" aria-current="page">Podcasts</a></li>
                 <li><a href="/help/">Support</a></li>
-<li><a href="/blog/">Blog</a></li>
-<li><a href="/th/podcaster/form.html" class="lang-switch" hreflang="th" lang="th">ไทย</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/th/podcaster/form.html" class="lang-switch" hreflang="th" lang="th">ไทย</a></li>
             </ul>
         </nav>
     </header>
@@ -759,6 +759,7 @@
     <script src="/JavaScript/viewport-fix.js"></script>
     <script src="/JavaScript/mobile-menu.js"></script>
 
+<script src="/JavaScript/site-config.js"></script>
 </body>
 
 </html>

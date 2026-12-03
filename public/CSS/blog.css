@@ -1,17 +1,28 @@
-.blog-wrap { max-width: 880px; margin: 0 auto; padding: 140px 24px 80px; color: var(--subtext); font-family: "Inter", "IBM Plex Sans Thai", sans-serif; }
-.blog-head h1 { font-family: "Chillax-Variable", sans-serif; font-size: clamp(2.4rem, 6vw, 4rem); color: var(--text); line-height: 1.05; }
-.blog-head p { margin-top: 12px; font-size: 1.1rem; }
-#blog-list { display: grid; gap: 24px; margin-top: 40px; }
-.blog-card { display: grid; grid-template-columns: 220px 1fr; gap: 20px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 20px; overflow: hidden; }
-.blog-card:not(:has(.blog-cover)) { grid-template-columns: 1fr; }
-.blog-cover img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 150px; }
-.blog-card-body { padding: 22px 24px 22px 0; }
-.blog-card:not(:has(.blog-cover)) .blog-card-body { padding-left: 24px; }
-.blog-card time, .blog-meta { font-size: .85rem; opacity: .7; }
-.blog-card h2 { font-size: 1.4rem; margin: 6px 0 8px; line-height: 1.25; }
-.blog-card h2 a { color: inherit; text-decoration: none; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+a { text-decoration: none; color: inherit; }
+body { font-family: "Inter", "IBM Plex Sans Thai", sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: clip; }
+.main-content { width: 100%; max-width: 1400px; margin: 0 auto; padding: 4rem 2rem 6rem; flex: 1; }
+.blog-wrap { flex: 1; width: 100%; }
+
+/* Blog list: same card language as the podcast grid */
+#blog-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+.blog-card { display: flex; flex-direction: column; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 20px; overflow: hidden; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); opacity: 0; transform: translateY(28px); transition: transform .38s ease, border-color .3s ease, box-shadow .38s ease; }
+.blog-card.visible { opacity: 1; transform: translateY(0); transition: opacity .55s ease, transform .55s ease, border-color .3s ease, box-shadow .38s ease; }
+.blog-card:hover { transform: translateY(-8px) scale(1.01); border-color: rgba(255,0,0,.5); box-shadow: 0 24px 50px var(--card-hover-shadow), 0 0 0 1px rgba(255,0,0,.15); }
+.blog-cover { display: block; aspect-ratio: 16 / 10; overflow: hidden; }
+.blog-cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s cubic-bezier(.25,.8,.25,1); }
+.blog-card:hover .blog-cover img { transform: scale(1.06); }
+.blog-card-body { padding: 1.3rem 1.4rem 1.5rem; }
+.blog-card:not(:has(.blog-cover)) .blog-card-body { padding-top: 1.6rem; }
+.blog-card time, .blog-meta { font-size: .85rem; color: var(--subtext); opacity: .8; }
+.blog-card h2 { font-size: 1.3rem; margin: 6px 0 8px; line-height: 1.25; color: var(--text); }
 .blog-card h2 a:hover { color: var(--red); }
-.blog-empty { text-align: center; padding: 60px 0; opacity: .7; }
+.blog-card p { color: var(--subtext); font-size: .95rem; }
+.blog-empty { grid-column: 1 / -1; text-align: center; padding: 60px 0; color: var(--subtext); }
+@media (max-width: 768px) { #blog-list { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.4rem; } }
+@media (max-width: 480px) { #blog-list { grid-template-columns: 1fr; } .main-content { padding: 2.5rem 1.2rem 4rem; } }
+@media (prefers-reduced-motion: reduce) { .blog-card { opacity: 1; transform: none; } }
+.blog-wrap { max-width: 880px; margin: 0 auto; padding: 140px 24px 80px; color: var(--subtext); font-family: "Inter", "IBM Plex Sans Thai", sans-serif; }
 #blog-post h1 { font-family: "Chillax-Variable", sans-serif; font-size: clamp(2rem, 5vw, 3.2rem); color: var(--text); line-height: 1.1; margin: 16px 0 10px; }
 .blog-back { color: var(--red); text-decoration: none; font-weight: 600; }
 .blog-hero { width: 100%; border-radius: 20px; margin: 24px 0; }
@@ -23,5 +34,4 @@
 .blog-body img { max-width: 100%; border-radius: 12px; }
 .blog-body pre, .blog-body code { background: var(--card-border); border-radius: 6px; font-size: .92em; }
 .blog-body code { padding: 2px 6px; } .blog-body pre { padding: 14px; overflow-x: auto; }
-@media (max-width: 640px) { .blog-card { grid-template-columns: 1fr; } .blog-card-body { padding: 0 20px 20px; } }
 .site-notice { margin: 0 auto; max-width: 880px; padding: 12px 18px; border: 1px solid var(--card-border); border-radius: 14px; }

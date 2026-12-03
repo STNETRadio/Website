@@ -16,7 +16,7 @@ body {
     color: var(--text-color);
     margin: 0;
     padding: 0;
-    overflow-x: hidden;
+    overflow-x: clip;
     font-family: "Inter", "IBM Plex Sans Thai", sans-serif;
     transition: background-color 0.3s, color 0.3s;
 }
@@ -47,46 +47,6 @@ body {
     }
 }
 
-/* Custom Header Override for this dark page */
-header {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-    top: 0;
-    width: 100%;
-    max-width: 1200px;
-    left: 50%;
-    transform: translateX(-50%) !important;
-    padding: 1.5rem 2rem;
-    position: absolute;
-    border-radius: 0 !important;
-}
-
-header:hover {
-    background: transparent !important;
-    box-shadow: none !important;
-    transform: translateX(-50%) !important;
-}
-
-.brand {
-    color: var(--brand-color) !important;
-}
-
-nav a {
-    color: var(--subtext-color) !important;
-}
-
-nav a:hover,
-nav a.active-link {
-    color: var(--brand-color) !important;
-}
-
-#hamburger-btn span {
-    background-color: var(--brand-color) !important;
-}
-
 .coming-soon-container {
     display: flex;
     flex-direction: column;
@@ -94,7 +54,7 @@ nav a.active-link {
     justify-content: center;
     min-height: 100dvh;
     text-align: center;
-    padding: 2rem;
+    padding: 7rem 2rem 2rem;
     position: relative;
     z-index: 1;
 }
@@ -218,22 +178,6 @@ strong {
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
     background: var(--button-hover-bg);
     color: var(--button-hover-text);
-}
-
-footer {
-    position: absolute;
-    bottom: 0;
-    width: 100%;
-    text-align: center;
-    padding: 2rem;
-    color: var(--subtext-color);
-    font-size: 0.9rem;
-    pointer-events: none;
-    /* Let clicks pass through if needed, though links need events */
-}
-
-footer p {
-    margin: 0;
 }
 
 /* Dark Mode Overrides */

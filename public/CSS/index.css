@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Source+Sans+3:wght@200..900&display=swap');
+@import url('/CSS/fonts.css');
 
 * {
   margin: 0;
@@ -17,7 +17,7 @@ body {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color 0.3s, color 0.3s;
 }
 
@@ -218,4 +218,7 @@ h2 {
 
 .delay-2 {
   animation-delay: 0.4s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up { opacity: 1; animation: none; }
 }

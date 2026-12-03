@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap');
+@import url('/CSS/fonts.css');
 
 @font-face {
   font-family: 'Chillax-Variable';
@@ -37,7 +37,6 @@
 html {
   background-color: var(--bg, #ffffff);
   min-height: 100dvh;
-  height: 100%;
   width: 100%;
   margin: 0;
   padding: 0;
@@ -47,12 +46,13 @@ html {
 body {
   background-color: var(--bg, #ffffff);
   min-height: 100dvh;
-  height: 100%;
   width: 100%;
   margin: 0;
   padding: 0;
   position: relative;
 }
+
+html { overflow-x: clip; }
 
 /* New Floating "Island" Header */
 header {
@@ -106,17 +106,17 @@ header:hover {
   white-space: nowrap;
 }
 
-nav ul {
+header nav ul {
   display: flex;
   list-style: none;
-  gap: 1rem;
+  gap: clamp(0.6rem, 1.6vw, 1rem);
   margin: 0;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: flex-end;
   align-items: center;
 }
 
-nav a {
+header nav a {
   text-decoration: none;
   color: #444;
   font-weight: 500;
@@ -128,12 +128,13 @@ nav a {
   white-space: nowrap;
 }
 
-nav a:hover {
+header nav a:hover,
+header nav a[aria-current="page"] {
   color: #cc0000;
 }
 
 /* Minimal Dot Indicator on Hover */
-nav a::after {
+header nav a::after {
   content: '';
   position: absolute;
   width: 4px;
@@ -146,7 +147,8 @@ nav a::after {
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-nav a:hover::after {
+header nav a:hover::after,
+header nav a[aria-current="page"]::after {
   transform: translateX(-50%) scale(1);
 }
 
@@ -181,7 +183,7 @@ nav a:hover::after {
     border-radius: 0;
     border: none;
     border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-    padding: 0.5rem 1.5rem;
+    padding: max(0.5rem, env(safe-area-inset-top, 0px)) 1.5rem 0.5rem;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
@@ -200,7 +202,7 @@ nav a:hover::after {
   }
 
   /* Premium Full-Screen Overlay Menu */
-  nav {
+  header nav {
     position: fixed;
     top: 0;
     left: 0;
@@ -231,14 +233,14 @@ nav a:hover::after {
     border-top: none;
   }
 
-  nav ul {
+  header nav ul {
     flex-direction: column;
     align-items: center;
     gap: 2.5rem;
     width: 100%;
   }
 
-  nav a {
+  header nav a {
     font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif;
 
 
@@ -277,8 +279,16 @@ nav a:hover::after {
     transition-delay: 0.4s;
   }
 
+  header.mobile-nav-open nav li:nth-child(5) a {
+    transition-delay: 0.5s;
+  }
+
+  header.mobile-nav-open nav li:nth-child(6) a {
+    transition-delay: 0.6s;
+  }
+
   /* Hide the dot indicator on mobile for a cleaner look */
-  nav a::after {
+  header nav a::after {
     display: none;
   }
 
@@ -355,15 +365,15 @@ nav a:hover::after {
     color: #fff;
   }
 
-  nav a {
+  header nav a {
     color: #ccc;
   }
 
-  nav a:hover {
+  header nav a:hover {
     color: #fff;
   }
 
-  nav a::after {
+  header nav a::after {
     background: #ff3333;
   }
 
@@ -376,11 +386,11 @@ nav a:hover::after {
   }
 
   @media (max-width: 700px) {
-    nav {
+    header nav {
       background: rgba(0, 0, 0, 0.95);
     }
 
-    nav a {
+    header nav a {
       color: #fff;
     }
   }

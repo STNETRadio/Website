@@ -1,0 +1,113 @@
+/* STNET Worldwide company overview. Builds on brand.css + listing.css (theme variables, hero blobs). */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+body { font-family: "Inter", "IBM Plex Sans Thai", sans-serif; background: var(--bg); color: var(--subtext); line-height: 1.6; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: clip; }
+main { flex: 1; }
+i.fa-solid { color: var(--red); }
+
+.world-shell { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+.world-section { padding: 6rem 0; border-top: 1px solid var(--card-border); }
+.world-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--red); border: 1px solid rgba(255,0,0,.4); background: rgba(255,0,0,.06); padding: 5px 14px; border-radius: 50px; margin-bottom: 1.2rem; }
+h1, h2, h3 { font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif; color: var(--text); line-height: 1.1; }
+h2 { font-size: clamp(2rem, 5vw, 3.4rem); letter-spacing: -1px; }
+h3 { font-size: 1.3rem; margin-bottom: .5rem; }
+
+/* Hero */
+.world-hero { position: relative; overflow: hidden; padding: 10rem 0 6rem; background: var(--hero-gradient); }
+.world-orbit { position: absolute; border-radius: 50%; border: 1px solid rgba(255,0,0,.18); pointer-events: none; }
+.world-orbit-one { width: 700px; height: 700px; top: -200px; right: -200px; }
+.world-orbit-two { width: 460px; height: 460px; bottom: -180px; left: -120px; }
+.world-hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 3rem; align-items: center; }
+.world-hero h1 { font-size: clamp(3rem, 8vw, 6rem); font-weight: 800; letter-spacing: -2px; line-height: .95; margin-bottom: 1.5rem; }
+.world-hero h1 span { color: var(--red); }
+.world-hero-copy p { font-size: 1.1rem; max-width: 560px; }
+.world-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.world-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .8rem 1.8rem; border-radius: 50px; font-weight: 600; font-size: .9rem; text-transform: uppercase; letter-spacing: .5px; transition: transform .2s, box-shadow .2s, background .2s; }
+.world-button:hover { transform: translateY(-2px); }
+.world-button-primary { background: var(--red); color: #fff; box-shadow: 0 10px 28px var(--red-glow); }
+.world-button-secondary { border: 1px solid var(--card-border); color: var(--subtext); background: var(--card-bg); }
+.world-button-secondary:hover { border-color: var(--red); color: var(--red); }
+
+.world-visual { position: relative; width: 100%; max-width: 420px; aspect-ratio: 1; margin: 0 auto; border-radius: 50%; border: 1px dashed rgba(255,0,0,.35); }
+.world-core { position: absolute; inset: 24%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 50%; box-shadow: 0 20px 60px var(--card-hover-shadow); font-family: "Chillax-Variable", sans-serif; }
+.world-core i { font-size: 2rem; margin-bottom: .3rem; }
+.world-core span { font-size: .8rem; letter-spacing: 3px; }
+.world-core strong { color: var(--text); font-size: 1.2rem; }
+.world-node { position: absolute; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; background: var(--card-bg); border: 1px solid rgba(255,0,0,.35); border-radius: 50%; box-shadow: 0 10px 30px var(--card-hover-shadow); }
+.world-node-media { top: -2%; left: 50%; transform: translateX(-50%); }
+.world-node-education { bottom: 14%; left: 2%; }
+.world-node-entertainment { bottom: 14%; right: 2%; }
+
+/* Intro */
+.world-intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+.world-intro-copy p + p { margin-top: 1.1rem; }
+.world-intro-copy p { font-size: 1.05rem; }
+
+/* Headings with counters */
+.world-section-heading { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem; }
+.world-count { font-size: .85rem; text-transform: uppercase; letter-spacing: 1.5px; opacity: .8; }
+
+/* Cards */
+.world-business-grid, .world-card-grid, .world-principle-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.world-business-card, .world-card, .world-principle { position: relative; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 20px; padding: 2rem; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
+.world-business-card:hover, .world-card:hover, .world-principle:hover { transform: translateY(-6px); border-color: rgba(255,0,0,.5); box-shadow: 0 24px 50px var(--card-hover-shadow); }
+.world-business-card > i, .world-principle > i { font-size: 1.6rem; margin-bottom: 1rem; display: block; }
+.world-business-card > span { position: absolute; top: 1.5rem; right: 1.8rem; font-family: "Chillax-Variable", sans-serif; font-size: 2rem; font-weight: 700; color: var(--red); opacity: .25; }
+.world-card { display: flex; flex-direction: column; }
+.world-card-icon { width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; background: var(--red-dim); border-radius: 14px; margin-bottom: 1rem; }
+.world-card-meta { font-size: .78rem; text-transform: uppercase; letter-spacing: 1.5px; opacity: .75; margin-bottom: .4rem; }
+.world-card p { flex: 1; }
+.world-card-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.2rem 0; }
+.world-card-tags span { font-size: .75rem; padding: 4px 12px; border: 1px solid var(--card-border); border-radius: 50px; }
+.world-card-link, .world-card-status { font-weight: 600; font-size: .9rem; color: var(--red); display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.world-card-status { color: var(--subtext); font-weight: 500; }
+.world-card-link:hover i { transform: translateX(3px); }
+.world-card-link i { transition: transform .2s; }
+
+/* Capabilities */
+.world-capability-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+.world-capability-lede { margin-top: 1.2rem; font-size: 1.05rem; }
+.world-capability-list { display: grid; gap: 1rem; }
+.world-capability-list > div { display: flex; gap: 1rem; align-items: flex-start; padding: 1.2rem 1.4rem; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; }
+.world-capability-list i { font-size: 1.3rem; width: 28px; text-align: center; margin-top: 3px; }
+.world-capability-list strong { display: block; color: var(--text); font-family: "Chillax-Variable", sans-serif; }
+.world-capability-list small { font-size: .9rem; }
+
+.world-principles h2 { margin-bottom: 3rem; }
+
+/* Structure map */
+.world-structure h2 { margin-bottom: 3rem; }
+.world-structure-map { display: flex; flex-direction: column; align-items: center; }
+.world-structure-parent { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1.6rem 2.4rem; background: var(--red); color: #fff; border-radius: 20px; box-shadow: 0 16px 40px var(--red-glow); font-family: "Chillax-Variable", sans-serif; }
+.world-structure-parent i, .world-structure-parent strong { color: #fff; }
+.world-structure-parent strong { font-size: 1.4rem; }
+.world-structure-parent span { font-size: .75rem; letter-spacing: 2px; text-transform: uppercase; opacity: .85; }
+.world-structure-line { width: 2px; height: 40px; background: linear-gradient(var(--red), rgba(255,0,0,.2)); }
+.world-structure-children { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; position: relative; padding-top: 1.5rem; }
+.world-structure-children::before { content: ""; position: absolute; top: 0; left: 16.6%; right: 16.6%; height: 2px; background: rgba(255,0,0,.25); }
+.world-structure-children > div { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .3rem; padding: 1.5rem; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; }
+.world-structure-children strong { color: var(--text); font-family: "Chillax-Variable", sans-serif; }
+.world-structure-children span { font-size: .85rem; }
+
+/* Closing */
+.world-closing-panel { text-align: center; padding: 4rem 2rem; background: var(--hero-gradient); border: 1px solid var(--card-border); border-radius: 28px; max-width: 1000px; }
+.world-closing-panel > i { font-size: 2.2rem; display: block; margin-bottom: 1rem; }
+.world-closing-panel h2 { margin-bottom: 1rem; }
+.world-closing-panel p { max-width: 560px; margin: 0 auto; }
+.world-closing-panel .world-actions { justify-content: center; }
+
+@media (max-width: 960px) {
+  .world-hero-grid, .world-intro-grid, .world-capability-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+  .world-visual { max-width: 340px; }
+  .world-business-grid, .world-card-grid, .world-principle-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .world-shell { padding: 0 1.2rem; }
+  .world-section { padding: 4rem 0; }
+  .world-hero { padding: 8rem 0 4rem; }
+  .world-structure-children { grid-template-columns: 1fr; }
+  .world-structure-children::before { display: none; }
+  .world-actions .world-button { width: 100%; }
+  .world-closing-panel { padding: 2.5rem 1.2rem; border-radius: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

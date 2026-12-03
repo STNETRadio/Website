@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "เล่าเรื่องเก่ง",
             creator: "sorasukt",
-            image: "/img/podcast/TMSA.png",
+            image: "/img/podcast/tmsa.webp",
             rating: "4.8",
             listeners: "54K",
             tags: ["originals", "history"],
@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Talking with LITALK",
             creator: "LITALK Education",
-            image: "/img/podcast/LITALK.png",
+            image: "/img/podcast/litalk.webp",
             rating: "New",
             listeners: "1K",
             tags: ["originals"],
@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "ติดกับเรื่องราว",
             creator: "sorasukt",
-            image: "/img/podcast/TIDKAB.png",
+            image: "/img/podcast/tidkab.webp",
             rating: "3.2",
             listeners: "317",
             tags: ["originals", "documentary"],

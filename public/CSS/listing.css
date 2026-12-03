@@ -178,3 +178,8 @@
     padding: 8rem 1.5rem 4rem;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up { opacity: 1; animation: none; }
+  .blob { animation: none; }
+}

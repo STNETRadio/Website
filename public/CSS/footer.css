@@ -24,6 +24,8 @@ footer .social-links a {
   transition: transform 0.2s;
 }
 
+footer .social-links a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; }
+
 footer .social-links a:hover {
   color: var(--red);
   transform: scale(1.2);

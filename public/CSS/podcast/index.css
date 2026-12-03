@@ -240,3 +240,6 @@ footer {
     padding: 2.5rem 1.2rem 8rem;
   }
 }
+@media (prefers-reduced-motion: reduce) {
+  .podcast-card { opacity: 1; transform: none; }
+}

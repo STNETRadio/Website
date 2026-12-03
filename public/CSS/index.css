@@ -219,3 +219,6 @@ h2 {
 .delay-2 {
   animation-delay: 0.4s;
 }
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up { opacity: 1; animation: none; }
+}

@@ -649,3 +649,6 @@ footer::before {
         margin: 0 0.75rem;
     }
 }
+@media (prefers-reduced-motion: reduce) {
+    [data-animate], .fade-in-up, .slide-up { opacity: 1; transform: none; animation: none; transition: none; }
+}

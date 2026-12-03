@@ -137,8 +137,17 @@ footer .st-link:hover { color: var(--red, #f00); text-decoration-color: currentC
   .footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.25rem; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
 }
-@media (max-width: 420px) {
-  footer { padding-inline: 0.75rem; }
-  .footer-card { border-radius: 22px; }
+@media (max-width: 760px) {
+  /* Edge-to-edge on phones: no inset card, border or shadow */
+  footer { padding: 0; }
+  .footer-card {
+    max-width: none;
+    border: 0;
+    border-top: 1px solid color-mix(in srgb, var(--ft-muted) 22%, transparent);
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    padding: 2rem 1.25rem 1.5rem;
+  }
 }
 @media print { footer { display: none; } }

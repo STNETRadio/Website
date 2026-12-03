@@ -128,7 +128,8 @@ nav a {
   white-space: nowrap;
 }
 
-nav a:hover {
+nav a:hover,
+nav a[aria-current="page"] {
   color: #cc0000;
 }
 
@@ -146,7 +147,8 @@ nav a::after {
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-nav a:hover::after {
+nav a:hover::after,
+nav a[aria-current="page"]::after {
   transform: translateX(-50%) scale(1);
 }
 
@@ -275,6 +277,14 @@ nav a:hover::after {
 
   header.mobile-nav-open nav li:nth-child(4) a {
     transition-delay: 0.4s;
+  }
+
+  header.mobile-nav-open nav li:nth-child(5) a {
+    transition-delay: 0.5s;
+  }
+
+  header.mobile-nav-open nav li:nth-child(6) a {
+    transition-delay: 0.6s;
   }
 
   /* Hide the dot indicator on mobile for a cleaner look */

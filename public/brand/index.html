@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Brand Guidelines | STNET Radio</title>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <meta name="description" content="Logo, colors, typography and usage rules for the STNET Radio brand." />
+  <link rel="canonical" href="https://stnetradio.com/brand/" />
+  <link rel="alternate" hreflang="th" href="https://stnetradio.com/th/brand/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stnetradio.com/brand/" />
+  <meta property="og:title" content="Brand Guidelines | STNET Radio" />
+  <meta property="og:description" content="Logo, colors, typography and usage rules for the STNET Radio brand." />
+  <meta property="og:image" content="https://stnetradio.com/img/STNETLOGO.png" />
+  <link rel="icon" href="/img/fav.ico" type="image/x-icon" />
+  <link rel="manifest" href="/manifest.json" />
+  <style>
+    :root { --bg: #ffffff; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #000000; } }
+    html, body { background-color: var(--bg) !important; margin: 0; min-height: 100dvh; }
+  </style>
+  <link rel="stylesheet" href="/CSS/fonts.css" />
+  <link rel="stylesheet" href="/CSS/brand.css" />
+  <link rel="stylesheet" href="/CSS/listing.css" />
+  <link rel="stylesheet" href="/CSS/footer.css" />
+  <style>
+    * { box-sizing: border-box; }
+    a { color: inherit; text-decoration: none; }
+    body { font-family: "Inter", "IBM Plex Sans Thai", sans-serif; color: var(--text); line-height: 1.7; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased; }
+    main { flex: 1; width: min(100% - 40px, 960px); margin: 0 auto; padding: 140px 0 72px; }
+    .eyebrow { display: flex; align-items: center; gap: 9px; color: var(--red); font-size: .76rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+    h1 { margin: 18px 0 16px; font: 700 clamp(2.3rem, 7vw, 4.25rem)/1.08 "Chillax-Variable", "IBM Plex Sans Thai", sans-serif; letter-spacing: -.045em; color: var(--text); }
+    .intro { max-width: 650px; color: var(--subtext); font-size: clamp(1rem, 2vw, 1.15rem); }
+    section { margin: 64px 0 0; }
+    h2 { margin: 0 0 8px; font: 650 1.6rem "Chillax-Variable", "IBM Plex Sans Thai", sans-serif; letter-spacing: -.02em; color: var(--text); }
+    .lead { margin: 0 0 22px; color: var(--subtext); max-width: 62ch; }
+    .logo-stage { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); gap: 14px; }
+    .logo-main { border-radius: 20px; overflow: hidden; background: #ff0000; aspect-ratio: 16/9; display: grid; place-items: center; }
+    .logo-main img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .logo-side { display: grid; gap: 14px; grid-template-rows: 1fr 1fr; }
+    .tile { border: 1px solid var(--card-border); border-radius: 20px; background: var(--bg-2, var(--card-bg)); display: grid; place-items: center; padding: 18px; min-height: 120px; }
+    .tile img { width: 72px; height: 72px; border-radius: 18px; }
+    .tile .wm { font: 700 1.9rem "Chillax-Variable", sans-serif; letter-spacing: -.03em; color: #000; }
+    .tile.dark { background: #000; border-color: #222; } .tile.dark .wm { color: #fff; }
+    .tile.light { background: #fff; border-color: #e5e5e5; }
+    .btnrow { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .dl { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px; background: var(--red); color: #fff !important; font-weight: 600; font-size: .9rem; }
+    .dl.alt { background: transparent; color: var(--text) !important; border: 1px solid var(--card-border); }
+    .dl:hover { filter: brightness(.92); }
+    .swatches { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 12px; }
+    .sw { border: 1px solid var(--card-border); border-radius: 16px; overflow: hidden; background: var(--bg-2, var(--card-bg)); }
+    .sw i { display: block; height: 92px; }
+    .sw div { padding: 12px 14px; font-size: .82rem; color: var(--subtext); }
+    .sw strong { display: block; color: var(--text); font: 600 .95rem "Chillax-Variable", "IBM Plex Sans Thai", sans-serif; }
+    .sw code { font: 500 .78rem ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .type-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: 18px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--card-border); }
+    .type-row small { color: var(--subtext); font-size: .82rem; }
+    .type-row b { display: block; color: var(--text); font-size: 1rem; }
+    .spec-chillax { font: 700 clamp(1.6rem,4vw,2.4rem)/1.15 "Chillax-Variable", sans-serif; letter-spacing: -.03em; color: var(--text); }
+    .spec-inter { font: 400 1.1rem/1.6 "Inter", sans-serif; color: var(--text); }
+    .spec-thai { font: 500 1.3rem/1.6 "IBM Plex Sans Thai", sans-serif; color: var(--text); }
+    .rules { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+    .rule { padding: 20px 22px; border: 1px solid var(--card-border); border-radius: 16px; background: var(--bg-2, var(--card-bg)); }
+    .rule h3 { margin: 0 0 10px; font: 650 1.05rem "Chillax-Variable", "IBM Plex Sans Thai", sans-serif; display: flex; align-items: center; gap: 8px; color: var(--text); }
+    .rule h3::before { content: "\2713"; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #16a34a; color: #fff; font-size: .75rem; }
+    .rule.no h3::before { content: "\2715"; background: var(--red); }
+    .rule ul { margin: 0; padding-left: 18px; color: var(--subtext); font-size: .93rem; }
+    .rule li + li { margin-top: 6px; }
+    .contact { margin-top: 56px; padding: 20px 22px; border-left: 3px solid var(--red); border-radius: 0 12px 12px 0; background: var(--bg-2, var(--card-bg)); color: var(--subtext); }
+    .contact strong { color: var(--text); }
+    .contact a { color: var(--red); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 760px) { .logo-stage { grid-template-columns: 1fr; } .logo-side { grid-template-columns: 1fr 1fr; grid-template-rows: none; } .swatches { grid-template-columns: repeat(2, minmax(0,1fr)); } .type-row, .rules { grid-template-columns: 1fr; } main { padding-top: 110px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">STNET Radio</a>
+    <button id="hamburger-btn" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plus/">SNR+</a></li>
+        <li><a href="/podcast/">Podcasts</a></li>
+        <li><a href="/help/">Support</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/th/brand/" class="lang-switch" hreflang="th" lang="th">ไทย</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="eyebrow">Resources</div>
+    <h1>Brand guidelines.</h1>
+    <p class="intro">Everything you need to represent STNET Radio correctly — our logo, colors, typefaces and a few simple rules. Please follow them whenever you mention or link to us.</p>
+
+    <section aria-labelledby="logo-h">
+      <h2 id="logo-h">Logo</h2>
+      <p class="lead">The STNET Radio logo is a bold “STNET” wordmark with “radio” set beneath it. It appears in white on STNET red, or as plain text in the site’s header.</p>
+      <div class="logo-stage">
+        <div class="logo-main"><img src="/img/STNETLOGO.png" alt="STNET Radio logo" width="3840" height="2160" loading="lazy" /></div>
+        <div class="logo-side">
+          <div class="tile light"><span class="wm font-brand">STNET Radio</span></div>
+          <div class="tile dark"><img src="/img/fav.png" alt="App icon" width="72" height="72" loading="lazy" /></div>
+        </div>
+      </div>
+      <div class="btnrow">
+        <a class="dl" href="/img/STNETLOGO.png" download>Download logo (PNG)</a>
+        <a class="dl alt" href="/img/fav.png" download>Download app icon (PNG)</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="color-h">
+      <h2 id="color-h">Color</h2>
+      <p class="lead">Red is the voice of the brand. Use it sparingly and let black and white do the rest.</p>
+      <div class="swatches">
+      <div class="sw"><i style="background:#ff0000"></i><div><strong>STNET Red</strong><code>#FF0000</code><br>Primary — logo, accents, links</div></div>
+      <div class="sw"><i style="background:#cc0000"></i><div><strong>Deep Red</strong><code>#CC0000</code><br>Hover and active states</div></div>
+      <div class="sw"><i style="background:#000000"></i><div><strong>Black</strong><code>#000000</code><br>Dark theme background</div></div>
+      <div class="sw"><i style="background:#ffffff;box-shadow:inset 0 0 0 1px #e5e5e5"></i><div><strong>White</strong><code>#FFFFFF</code><br>Light theme background</div></div>
+      <div class="sw"><i style="background:#333333"></i><div><strong>Graphite</strong><code>#333333</code><br>Secondary text</div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="type-h">
+      <h2 id="type-h">Typography</h2>
+      <p class="lead">Two families carry the brand. Chillax gives headlines and the wordmark their shape; Inter keeps reading comfortable. Thai text uses IBM Plex Sans Thai.</p>
+    <div class="type-row"><div><b>Chillax</b><small>Headlines, brand name</small></div><div class="spec-chillax">Listen anywhere.</div></div>
+    <div class="type-row"><div><b>Inter</b><small>Body text and interface</small></div><div class="spec-inter">The quick brown fox jumps over the lazy dog. 0123456789</div></div>
+    <div class="type-row"><div><b>IBM Plex Sans Thai</b><small>Thai text</small></div><div class="spec-thai">เสียงที่ฟังได้ทุกที่ ทุกเวลา</div></div>
+    </section>
+
+    <section aria-labelledby="use-h">
+      <h2 id="use-h">Using the brand</h2>
+      <div class="rules">
+        <div class="rule"><h3>Do</h3><ul><li>Write the name as “STNET Radio” and “SNR+”</li><li>Keep clear space around the logo equal to the height of the “T”</li><li>Use the logo at least 96 px wide on screen</li><li>Place the logo on STNET red, black or white</li></ul></div>
+        <div class="rule no"><h3>Don’t</h3><ul><li>Stretch, rotate, outline or add effects to the logo</li><li>Recolor the logo or place it on busy imagery</li><li>Write “Stnet”, “STNet” or “stnet radio”</li><li>Imply endorsement or partnership without permission</li></ul></div>
+      </div>
+    </section>
+
+    <div class="contact"><strong>Need other formats or permission?</strong> Email <a href="mailto:support@stnetradio.com">support@stnetradio.com</a> and tell us how you plan to use the brand.</div>
+  </main>
+
+  <footer>
+  <div class="footer-card">
+    <div class="footer-top">
+      <div class="footer-about">
+        <a href="/" class="footer-brand">STNET Radio</a>
+        <p class="footer-desc">Independent podcasts and audio from Thailand — made to be heard, shared, and kept.</p>
+        <div class="social-links" aria-label="STNET Radio social media">
+          <a href="https://facebook.com/stnetradio" aria-label="STNET Radio on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://x.com/stnetradio" aria-label="STNET Radio on X"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+          <a href="https://instagram.com/stnetradio" aria-label="STNET Radio on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer-cols" aria-label="Footer navigation">
+      <div class="footer-col">
+        <p class="footer-title">Product</p>
+        <ul>
+          <li><a href="/plus/">SNR+</a></li>
+          <li><a href="/podcast/">Podcasts</a></li>
+          <li><a href="/mfd/">Move Forward</a></li>
+          <li><a href="/files/">Files</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Resources</p>
+        <ul>
+          <li><a href="/help/">Support Center</a></li>
+          <li><a href="/help/getting-started/">Getting started</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/rss.html">RSS</a></li>
+          <li><a href="/brand/">Brand guidelines</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-title">Company</p>
+        <ul>
+          <li><a href="/world/">About STNET</a></li>
+          <li><a href="/podcaster/">Become a podcaster</a></li>
+          <li><a href="/help/announce/">Announcements</a></li>
+          <li><a href="mailto:support@stnetradio.com">Contact</a></li>
+        </ul>
+      </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 <span class="font-brand">STNET Radio</span>. All rights reserved.</p>
+      <p class="footer-legal">
+        <a href="/Privacy-Policy/" class="st-link">Privacy Policy</a>
+        <a href="/Terms-of-Service/" class="st-link">Terms of Service</a>
+      </p>
+    </div>
+  </div>
+  <div class="footer-mark" aria-hidden="true">STNET</div>
+</footer>
+  <script src="/JavaScript/viewport-fix.js"></script>
+  <script src="/JavaScript/mobile-menu.js"></script>
+</body>
+</html>

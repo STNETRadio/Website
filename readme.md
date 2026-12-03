@@ -17,29 +17,37 @@ STNET Radio is built to be "A Home for Podcasts," offering curated listening exp
 
 ## 📂 Directory Structure
 
-The project is organized as follows:
-
 ```text
-stnetradio/
-├── CSS/                 # Global and specific stylesheets
-│   ├── brand.css        # Global branding variables (colors, fonts)
-│   ├── index.css        # Homepage specific styles
-│   ├── podcast/         # Styles for podcast listing pages
-│   └── ...
-├── JavaScript/          # Client-side logic
-│   └── podcast/         # Scripts for rendering podcast lists and filtering
-├── fonts/               # Self-hosted font files (Chillax, etc.)
-├── img/                 # Static assets (Logos, icons, banners)
-├── th/                  # Thai language localization
-│   ├── index.html       # Thai Homepage
-│   ├── plus/            # Thai SNR+ pages
-│   └── podcast/         # Thai Podcast pages
-├── plus/                # English SNR+ (Premium) section
-├── podcast/             # English Podcast listing section
-├── index.html           # Main Entry Point (English Homepage)
-├── Privacy-Policy.html  # Legal documentation
-└── Terms-of-Service.html# Legal documentation
-````
+website/
+├── index.html           # "Under maintenance" placeholder (served at the repo root only)
+├── wrangler.jsonc       # Cloudflare static-assets config (serves ./public)
+├── CNAME
+└── public/              # The actual website — deploy this directory
+    ├── index.html       # English homepage (default language, no prefix)
+    ├── th/              # Thai site (/th/…) mirrors the English tree
+    ├── help/            # Help / Support centre (EN)  — /support redirects here
+    │   └── …            # getting-started, guides, plus, gumroad, rewrite, archive, announce, forwarding
+    ├── th/help/         # Help / Support centre (TH)
+    ├── blog/            # Blog list (EN) + post.html template; posts live at /blog/<slug>
+    ├── th/blog/         # Blog list (TH);                   posts live at /th/blog/<slug>
+    ├── CSS/  JavaScript/  fonts/  img/
+    ├── _redirects       # /support aliases + clean blog permalinks
+    └── _headers
+```
+
+### Languages
+* English = no prefix (`/`, `/podcast/`, `/help/`, `/blog/`)
+* Thai = `/th` prefix (`/th/`, `/th/podcast/`, `/th/help/`, `/th/blog/`)
+* `/ไทย` is kept only as a redirect to `/th/`.
+
+### Blog
+Posts are written in the Workat dashboard (`workat.stnetradio.com/dashboard`) and served by the
+Workat Cloudflare Worker (`/api/public/blog`). The pages here only render them. Permalinks are clean
+paths — `/blog/my-post`, never `?id=` or `.html`.
+
+### Support site
+The Help Center content came from `STNETRadio/support` (EN) and `STNETRadio/THA-SUPPORT` (TH).
+Notices shown on it are managed from the Workat dashboard.
 
 ## 🛠️ Tech Stack
 

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ได้รับใบสมัครเรียบร้อยแล้ว | STNET Radio</title>
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="/img/fav.ico" type="image/x-icon" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <style>
+        /* CRITICAL: Inline to prevent flash of wrong background */
+        :root {
+            --bg: #ffffff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+            }
+        }
+
+        html {
+            background-color: var(--bg) !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            min-height: 100dvh !important;
+            height: 100% !important;
+        }
+
+        body {
+            background-color: var(--bg) !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            min-height: 100dvh !important;
+            overflow-x: hidden !important;
+        }
+    </style>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/CSS/brand.css" />
+    <link rel="stylesheet" href="/CSS/footer.css" />
+    <link rel="stylesheet" href="/CSS/index.css" />
+    <link rel="stylesheet" href="/CSS/podcaster/thank-you.css" />
+</head>
+
+<body>
+
+    <header>
+        <a href="/th/" class="brand">STNET Radio</a>
+        <button id="hamburger-btn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </button>
+        <nav>
+            <ul>
+                <li><a href="/th/">หน้าหลัก</a></li>
+                <li><a href="/th/plus/">SNR+</a></li>
+                <li><a href="/th/podcast/">รายการ</a></li>
+                <li><a href="/th/help/">ช่วยเหลือ</a></li>
+<li><a href="/th/blog/">บล็อก</a></li>
+<li><a href="/podcaster/thank-you.html" class="lang-switch" hreflang="en" lang="en">English</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <div class="success-badge fade-in-up">
+                <i class="fa-solid fa-circle-check"></i> ได้รับใบสมัครแล้ว
+            </div>
+            <h1 class="fade-in-up delay-1">ขอบคุณ!</h1>
+            <p class="hero-sub fade-in-up delay-2">ขอบคุณ <span id="name-display">คุณพอดแคสเตอร์</span> —
+                เราจะติดต่อกลับในเร็วๆ นี้</p>
+            <div class="hero-desc fade-in-up delay-2">
+
+                <div class="alert">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <div><strong>โปรดบันทึกรหัสใบสมัครนี้</strong><br>
+                        โปรดเก็บรหัสใบสมัครนี้ไว้เพื่ออ้างอิง เราไม่สามารถมอบรหัสใบสมัครซ้ำได้</div>
+                </div>
+
+                <!-- CONFIRMATION CARD -->
+                <div class="confirmation-card">
+                    <div class="card-header">
+                        <div class="card-header-label">รหัสใบสมัครของคุณ</div>
+                        <div class="card-header-id" id="submission-id-display">-</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="data-row">
+                            <span class="data-label">ชื่อ</span>
+                            <span class="data-value" id="card-name-display">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">อายุ</span>
+                            <span class="data-value" id="age-display">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">อีเมลติดต่อ</span>
+                            <span class="data-value" id="email-display">-</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">ลิงก์ตัวอย่างเสียง</span>
+                            <span class="data-value" id="audio-link-display">-</span>
+                        </div>
+                    </div>
+                    <!-- DOCUMENT QR CODE (Receipt Footer) -->
+                    <div id="document-qr-section" style="display:none;">
+                        <p>ลิงก์เอกสาร</p>
+                        <div id="document-qr-code"></div>
+                        <a id="document-link-display" href="#" target="_blank" rel="noopener noreferrer"> <br>
+                            <i class="fa-solid fa-arrow-up-right-from-square"> เปิดลิงก์ </i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="disclaimer-box">
+                    พวกเราจะติดต่อกลับด้วยอีเมล <strong>hr@stnetradio.com</strong> หรืออีเมลเจ้าหน้าที่
+                    <strong>@stnetradio.com</strong> เท่านั้น<br>
+                    หากมีข้อสงสัย ติดต่อเราได้ที่ <strong>becomepodcaster@stnetradio.com</strong> ตลอด 24
+                    ชั่วโมง<br><br>
+                    <strong>ขอบคุณสำหรับการสมัครครับ!</strong>
+                </div>
+
+                <div class="scam-warning">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <div><strong>ระวังมิจฉาชีพ!</strong><br>
+                        STNET Radio จะไม่มีการเรียกเก็บเงินหรือขอข้อมูลบัญชีธนาคารใดๆ ทั้งสิ้น</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+
+            const name = params.get('name');
+            const age = params.get('age');
+            const email = params.get('email');
+            const audioLink = params.get('audioLink');
+            const submissionId = params.get('submissionId');
+            const documentLink = params.get('documentlink');
+
+            if (name) {
+                document.getElementById('name-display').textContent = name;
+                document.getElementById('card-name-display').textContent = name;
+            }
+            if (age) document.getElementById('age-display').textContent = age;
+            if (email) document.getElementById('email-display').textContent = email;
+            if (audioLink) {
+                const el = document.getElementById('audio-link-display');
+                const a = document.createElement('a');
+                a.href = audioLink;
+                a.textContent = audioLink;
+                a.target = '_blank';
+                a.rel = 'noopener noreferrer';
+                el.replaceWith(a);
+            }
+            if (submissionId) document.getElementById('submission-id-display').textContent = submissionId;
+            if (documentLink) {
+                document.getElementById('document-qr-section').style.display = '';
+                const linkEl = document.getElementById('document-link-display');
+                linkEl.href = documentLink;
+                new QRCode(document.getElementById('document-qr-code'), {
+                    text: documentLink,
+                    width: 180,
+                    height: 180,
+                    colorDark: '#000000',
+                    colorLight: '#ffffff',
+                    correctLevel: QRCode.CorrectLevel.M
+                });
+            }
+        });
+    </script>
+    <script src="/JavaScript/viewport-fix.js"></script>
+    <script src="/JavaScript/mobile-menu.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>พอดคาสต์ | STNET Radio</title>
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+
+    <link rel="icon" href="/img/fav.ico" type="image/x-icon" />
+
+    <!-- Open Graph / Twitter Card Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stnetradio.com/th/podcast/">
+    <meta property="og:title" content="พอดคาสต์ | STNET Radio">
+    <meta property="og:description"
+        content="พอดคาสต์ที่คัดสรรมาเพื่อผู้ที่อยากรู้อยากเห็น ประวัติศาสตร์ วัฒนธรรม และการเดินทางส่วนตัว">
+    <meta property="og:image" content="https://stnetradio.com/img/og/th-podcast.png">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://stnetradio.com/th/podcast/">
+    <meta property="twitter:title" content="พอดคาสต์ | STNET Radio">
+    <meta property="twitter:description"
+        content="พอดคาสต์ที่คัดสรรมาเพื่อผู้ที่อยากรู้อยากเห็น ประวัติศาสตร์ วัฒนธรรม และการเดินทางส่วนตัว">
+    <meta property="twitter:image" content="https://stnetradio.com/img/og/th-podcast.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <style>
+        /* CRITICAL: Inline to prevent flash of wrong background */
+        :root {
+            --bg: #ffffff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+            }
+        }
+
+        html {
+            background-color: var(--bg) !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            min-height: 100dvh !important;
+            height: 100% !important;
+        }
+
+        body {
+            background-color: var(--bg) !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            min-height: 100dvh !important;
+            overflow-x: hidden !important;
+        }
+    </style>
+
+    <link rel="stylesheet" href="/CSS/brand.css" />
+    <link rel="stylesheet" href="/CSS/podcast/index.css" />
+    <link rel="stylesheet" href="/CSS/podcast/player-overlay.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <header>
+        <a href="/th/" class="brand">STNET Radio</a>
+        <button id="hamburger-btn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </button>
+        <nav>
+            <ul>
+                <li><a href="/th">หน้าหลัก</a></li>
+                <li><a href="/th/plus/">SNR+</a></li>
+                <li><a href="/th/podcast/" class="active-link">พอดคาสต์</a></li>
+                <li><a href="/th/help/">ฝ่ายสนับสนุน</a></li>
+<li><a href="/th/blog/">บล็อก</a></li>
+<li><a href="/podcast/" class="lang-switch" hreflang="en" lang="en">English</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-tag"><i class="fa-solid fa-microphone-lines"></i> ซีรีส์ต้นฉบับ</span>
+            <h1 class="fade-in-up">เรื่องราวของ<br>เสียง</h1>
+            <p class="hero-desc fade-in-up delay-1">
+                พอดคาสต์ที่คัดสรรมาเพื่อผู้ที่อยากรู้อยากเห็น<br>
+                ประวัติศาสตร์ วัฒนธรรม และการเดินทางส่วนตัว
+            </p>
+        </div>
+    </div>
+
+    <!-- Podcast Grid -->
+    <main class="main-content">
+        <div class="podcasts-grid" id="podcastList"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <span class="copyright">© 2025 STNET Radio. สงวนลิขสิทธิ์</span>
+            <div class="footer-links">
+                <a href="/th">หน้าหลัก</a>
+                <a href="/th/plus/">SNR+</a>
+                <a href="/th/help/">ฝ่ายสนับสนุน</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Full Screen Player Overlay -->
+    <div id="playerOverlay" class="player-overlay">
+        <div id="headerBg" class="header-bg"></div>
+
+        <div id="loadingScreen" class="loading-screen" style="display: none;">
+            <div class="spinner"></div>
+            <div>กำลังโหลดพอดคาสต์...</div>
+        </div>
+
+        <div class="nav-header">
+            <button id="closeOverlayBtn" class="back-btn" aria-label="ย้อนกลับ">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <span id="navTitle" class="page-title">พอดคาสต์</span>
+        </div>
+
+        <div id="podcastHeader" class="podcast-header">
+            <!-- Injected by JS -->
+        </div>
+
+        <div class="episode-list">
+            <div class="list-header">
+                <span>ตอนทั้งหมด</span>
+                <span id="episodeCount" class="episode-count"></span>
+            </div>
+            <div id="episodeListContainer">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Bottom Player -->
+    <div id="stickyPlayer" class="sticky-player">
+        <div class="player-info">
+            <img id="playerCover" src="" alt="" class="player-thumb">
+            <div class="now-playing-text">
+                <div class="np-label">กำลังเล่น</div>
+                <div id="playerTitle" class="np-title">เลือกตอนที่จะฟัง</div>
+                <div id="playerShow" class="np-show"></div>
+            </div>
+        </div>
+        <div class="player-center">
+            <div class="player-controls">
+                <button id="skipBackBtn" class="skip-btn" aria-label="ย้อนกลับ 15 วินาที">
+                    <i class="fa-solid fa-rotate-left"></i><span>15</span>
+                </button>
+                <button id="stickyPlayBtn" class="custom-play-btn" aria-label="เล่น / หยุด">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+                <button id="skipFwdBtn" class="skip-btn" aria-label="ข้ามไป 15 วินาที">
+                    <i class="fa-solid fa-rotate-right"></i><span>15</span>
+                </button>
+            </div>
+            <div class="player-progress">
+                <span id="currentTime" class="time-label">0:00</span>
+                <input type="range" id="seekBar" class="seek-bar" min="0" max="100" value="0" step="0.1">
+                <span id="duration" class="time-label">0:00</span>
+            </div>
+        </div>
+        <audio id="mainAudio"></audio>
+    </div>
+
+    <script src="/JavaScript/podcast/index-th.js"></script>
+    <script src="/JavaScript/viewport-fix.js"></script>
+    <script src="/JavaScript/mobile-menu.js"></script>
+</body>
+
+</html>

@@ -321,33 +321,6 @@ details p {
 }
 
 /* --- Footer --- */
-footer {
-  margin-top: auto;
-  padding: 3rem 2rem;
-  border-top: 1px solid var(--border-color);
-  text-align: center;
-  font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif;
-}
-
-.footer-content {
-  display: flex;
-  justify-content: space-between;
-  max-width: 1200px;
-  margin: 0 auto;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-
-.copyright {
-  color: var(--subtext);
-}
-
-.footer-links a {
-  color: var(--red);
-  text-decoration: none;
-  margin-left: 1.5rem;
-  font-weight: 600;
-}
 
 /* --- Animations --- */
 @keyframes fadeInUp {
@@ -381,9 +354,6 @@ footer {
     font-size: 3.5rem;
   }
 
-  .footer-content {
-    flex-direction: column;
-  }
 }
 .feed-box input { min-width: 0; }
 .btn-copy { flex-shrink: 0; }

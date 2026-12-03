@@ -171,8 +171,7 @@ figcaption {
         padding: 0
     }
 
-    header,
-    footer {
+    header{
         display: none
     }
 

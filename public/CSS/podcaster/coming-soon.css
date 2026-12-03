@@ -180,22 +180,6 @@ strong {
     color: var(--button-hover-text);
 }
 
-footer {
-    position: absolute;
-    bottom: 0;
-    width: 100%;
-    text-align: center;
-    padding: 2rem;
-    color: var(--subtext-color);
-    font-size: 0.9rem;
-    pointer-events: none;
-    /* Let clicks pass through if needed, though links need events */
-}
-
-footer p {
-    margin: 0;
-}
-
 /* Dark Mode Overrides */
 @media (prefers-color-scheme: dark) {
     :root {

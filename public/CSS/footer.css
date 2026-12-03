@@ -3,8 +3,8 @@
 footer {
   font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif;
   padding: 4rem 2rem;
-  background-color: var(--bg);
-  color: var(--subtext);
+  background-color: var(--bg, Canvas);
+  color: var(--subtext, GrayText);
   text-align: center;
   border: none;
 }
@@ -18,7 +18,7 @@ footer .social-links {
 
 footer .social-links a {
   font-weight: 700;
-  color: var(--subtext);
+  color: var(--subtext, GrayText);
   text-decoration: none;
   font-size: 1.2rem;
   transition: transform 0.2s;
@@ -27,18 +27,18 @@ footer .social-links a {
 footer .social-links a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; }
 
 footer .social-links a:hover {
-  color: var(--red);
+  color: var(--red, #f00);
   transform: scale(1.2);
 }
 
 footer .copyright {
   font-weight: 600;
-  color: var(--subtext);
+  color: var(--subtext, GrayText);
   margin-bottom: 0.5rem;
 }
 
 footer .st-link {
-  color: var(--subtext);
+  color: var(--subtext, GrayText);
   text-decoration: none;
   font-size: 0.85rem;
   margin: 0 0.5rem;
@@ -46,8 +46,9 @@ footer .st-link {
 }
 
 footer .st-link:hover {
-  color: var(--red);
+  color: var(--red, #f00);
   opacity: 1;
 }
 
 /* Dark mode handled by var(--bg) now */
+footer p:not(.copyright) { margin: 0; }

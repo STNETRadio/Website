@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STNET Radio Support - Help Center</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Global Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <i class="fa-solid fa-broadcast-tower"></i>
+                STNET Radio
+            </a>
+            <nav class="nav-links">
+                <a href="/help/" class="nav-link active">Support</a>
+                <a href="/plus/" class="nav-link">SNR+</a>
+                <a href="/podcast/" class="nav-link">Podcasts</a>
+                <a href="/blog/" class="nav-link">Blog</a>
+                <a href="/th/help/" class="nav-link lang-switch" hreflang="th">ไทย</a>
+                </nav>
+            <div class="header-actions">
+                <a href="/th/help/" class="btn btn-secondary" hreflang="th">ไทย</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container"><div id="site-notice" data-scope="support" data-lang="en"></div></div>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <h1>How can we help you?</h1>
+                <p>Search for answers, browse guides, or get in touch with our team.</p>
+
+                <div class="search-container">
+                    <i class="fa-solid fa-search search-icon"></i>
+                    <input type="text" class="search-input" placeholder="Search for articles, guides, and more...">
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Grid Navigation -->
+        <section class="container">
+            <div class="bento-grid">
+                <!-- Getting Started -->
+                <a href="getting-started/index.html" class="bento-card featured">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h3>Getting Started</h3>
+                    <p>New to STNET Radio? Learn the basics of setting up your account, tuning in, and customizing your
+                        experience.</p>
+                    <span class="card-link">Start here <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- User Guides -->
+                <a href="guides/index.html" class="bento-card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3>User Guides</h3>
+                    <p>Detailed tutorials on using all features of our platform.</p>
+                    <span class="card-link">Browse guides <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- STNET Radio+ -->
+                <a href="plus/index.html" class="bento-card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3>STNET Radio+</h3>
+                    <p>Manage your subscription and exclusive benefits.</p>
+                    <span class="card-link">Manage Plus <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- Announcements -->
+                <a href="announce/index.html" class="bento-card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <h3>Announcements</h3>
+                    <p>Stay updated with the latest news and feature releases.</p>
+                    <span class="card-link">Read news <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- Troubleshooting -->
+                <a href="#" class="bento-card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-wrench"></i>
+                    </div>
+                    <h3>Troubleshooting</h3>
+                    <p>Having issues? Find solutions to common problems.</p>
+                    <span class="card-link">Fix issues <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h4>STNET Radio</h4>
+                    <p>The premium digital radio experience. High-quality audio, curated content, and a community of
+                        music lovers.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Platform</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Player</a></li>
+                        <li><a href="#">Mobile App</a></li>
+                        <li><a href="#">Desktop App</a></li>
+                        <li><a href="#">CarPlay / Android Auto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Community</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Discord Server</a></li>
+                        <li><a href="#">Twitter / X</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Legal</h5>
+                    <ul class="footer-links">
+                        <li><a href="/Privacy-Policy/">Privacy Policy</a></li>
+                        <li><a href="/Terms-of-Service/">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Licenses</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 STNET Radio. All rights reserved.</span>
+                <div class="footer-lang">
+                    <i class="fa-solid fa-globe"></i> English (US)
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.site-header');
+            if (window.scrollY > 10) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+    <script src="/JavaScript/site-config.js"></script>
+</body>
+
+</html>

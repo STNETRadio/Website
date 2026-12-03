@@ -1,0 +1,10 @@
+{
+  // The site is served from ./public by Cloudflare (static assets).
+  // The repository root (index.html) is only a maintenance placeholder and is not deployed here.
+  "name": "stnetradio-website",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

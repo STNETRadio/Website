@@ -1,0 +1,12 @@
+# Cloudflare static-assets redirects / rewrites
+# Support lives at /help (EN) and /th/help (TH); /support is an alias.
+/support        /help/            301
+/support/       /help/            301
+/support/*      /help/:splat      301
+/th/support     /th/help/         301
+/th/support/    /th/help/         301
+/th/support/*   /th/help/:splat   301
+
+# Blog permalinks are clean paths (no query string, no .html): /blog/<slug>
+/blog/:slug     /blog/post.html     200
+/th/blog/:slug  /th/blog/post.html  200

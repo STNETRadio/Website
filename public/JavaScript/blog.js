@@ -3,7 +3,7 @@
 (function () {
   var lang = document.documentElement.lang === 'th' ? 'th' : 'en';
   var base = lang === 'th' ? '/th/blog/' : '/blog/';
-  var API = window.STNET_API || 'https://workat.stnetradio.com/api';
+  var API = window.STNET_API || 'https://api.stnetradio.com/api';
   var T = lang === 'th'
     ? { empty: 'ยังไม่มีบทความ', err: 'ไม่สามารถโหลดบทความได้ในขณะนี้', nf: 'ไม่พบบทความนี้', back: '← กลับไปที่บล็อก', locale: 'th-TH' }
     : { empty: 'No posts yet.', err: 'Unable to load posts right now.', nf: 'This post could not be found.', back: '← Back to Blog', locale: 'en-GB' };

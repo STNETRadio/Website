@@ -3,7 +3,7 @@
  * - Exposes window.STNET_API for the blog scripts
  */
 (function () {
-  var API = window.STNET_API_BASE || 'https://workat.stnetradio.com/api';
+  var API = window.STNET_API_BASE || 'https://api.stnetradio.com/api';
   window.STNET_API = API;
 
   function esc(s) {

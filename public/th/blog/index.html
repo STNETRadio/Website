@@ -9,11 +9,32 @@
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://stnetradio.com/th/blog/" />
   <link rel="alternate" hreflang="en" href="https://stnetradio.com/blog/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stnetradio.com/th/blog/" />
+  <meta property="og:title" content="บล็อก | STNET Radio" />
+  <meta property="og:description" content="เรื่องราว ข่าวสาร และเบื้องหลังจาก STNET Radio" />
+  <meta property="og:image" content="https://stnetradio.com/img/og/th-home.png" />
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="บล็อก | STNET Radio" />
+  <meta property="twitter:description" content="เรื่องราว ข่าวสาร และเบื้องหลังจาก STNET Radio" />
+  <meta property="twitter:image" content="https://stnetradio.com/img/og/th-home.png" />
   <link rel="icon" href="/img/fav.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Inline to prevent flash of wrong background */
+    :root { --bg: #ffffff; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #000000; } }
+    html, body { background-color: var(--bg) !important; margin: 0; min-height: 100dvh; }
+    body { overflow-x: hidden; }
+  </style>
   <link rel="manifest" href="/manifest.json" />
   <link rel="stylesheet" href="/CSS/brand.css" />
+  <link rel="stylesheet" href="/CSS/listing.css" />
   <link rel="stylesheet" href="/CSS/footer.css" />
   <link rel="stylesheet" href="/CSS/blog.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 </head>
 <body>
   <header>
@@ -30,8 +51,15 @@
       </ul>
     </nav>
   </header>
-  <main class="blog-wrap">
-    <div class="blog-head"><h1>บล็อก</h1><p>เรื่องราว ข่าวสาร และเบื้องหลังจาก STNET Radio</p></div>
+  <div class="hero">
+    <div class="hero-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+    <div class="hero-content">
+      <span class="hero-tag"><i class="fa-solid fa-newspaper"></i> เรื่องราวและข่าวสาร</span>
+      <h1 class="fade-in-up">เรื่องราว<br>และข่าวสาร</h1>
+      <p class="hero-desc fade-in-up delay-1">เรื่องราว ข่าวสาร และเบื้องหลัง<br>จาก STNET Radio</p>
+    </div>
+  </div>
+  <main class="main-content">
     <div id="site-notice" data-scope="site" data-lang="th"></div>
     <div id="blog-list" aria-live="polite"></div>
   </main>

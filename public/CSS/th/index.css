@@ -72,12 +72,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Thai Font Override for Mobile Menu */
-nav a {
-    font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif;
-    font-weight: 600;
-}
-
 /* Figure & fade */
 figure {
     width: 100%;

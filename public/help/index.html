@@ -8,6 +8,7 @@
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="/img/fav.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/CSS/brand.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="/CSS/vendor/fontawesome/all.min.css">
 <noscript><style>[data-animate],.fade-in-up,.fade-in,.slide-up{opacity:1!important;transform:none!important;animation:none!important}</style></noscript>
@@ -16,21 +17,20 @@
 <body>
 
     <!-- Global Header -->
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="/" class="logo">
-                STNET Radio
-            </a>
-            <nav class="nav-links">
-                <a href="/" class="nav-link">Home</a>
-                <a href="/plus/" class="nav-link">SNR+</a>
-                <a href="/podcast/" class="nav-link">Podcasts</a>
-                <a href="/help/" class="nav-link active" aria-current="page">Support</a>
-                <a href="/blog/" class="nav-link">Blog</a>
-                <a href="/th/help/" class="nav-link lang-switch" hreflang="th" lang="th">ไทย</a>
-                </nav>
-        </div>
-    </header>
+    <header>
+    <a href="/" class="brand">STNET Radio</a>
+    <button id="hamburger-btn" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plus/">SNR+</a></li>
+        <li><a href="/podcast/">Podcasts</a></li>
+        <li><a href="/help/" aria-current="page">Support</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/th/help/" class="lang-switch" hreflang="th" lang="th">ไทย</a></li>
+      </ul>
+    </nav>
+  </header>
 
     <main>
         <div class="container"><div id="site-notice" data-scope="support" data-lang="en"></div></div>
@@ -118,19 +118,9 @@
             <a href="/Terms-of-Service/" class="st-link">Terms of Service</a>
         </p>
     </footer>
-
-    <script>
-        // Header Scroll Effect
-        window.addEventListener('scroll', () => {
-            const header = document.querySelector('.site-header');
-            if (window.scrollY > 10) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-    </script>
     <script src="/JavaScript/site-config.js"></script>
+<script src="/JavaScript/viewport-fix.js"></script>
+<script src="/JavaScript/mobile-menu.js"></script>
 </body>
 
 </html>

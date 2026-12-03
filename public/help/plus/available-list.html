@@ -5,25 +5,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Availability Country - Help Center</title>
+    <link rel="stylesheet" href="/CSS/brand.css">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
     <!-- Global Header -->
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="/" class="logo">STNET Radio</a>
-            <nav class="nav-links">
-                <a href="/" class="nav-link">Home</a>
-                <a href="/plus/" class="nav-link">SNR+</a>
-                <a href="/podcast/" class="nav-link">Podcasts</a>
-                <a href="/help/" class="nav-link active" aria-current="page">Support</a>
-                <a href="/blog/" class="nav-link">Blog</a>
-                <a href="/th/help/plus/available-list.html" class="nav-link lang-switch" hreflang="th" lang="th">ไทย</a>
-            </nav>
-        </div>
-    </header>
+    <header>
+    <a href="/" class="brand">STNET Radio</a>
+    <button id="hamburger-btn" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/plus/">SNR+</a></li>
+        <li><a href="/podcast/">Podcasts</a></li>
+        <li><a href="/help/" aria-current="page">Support</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/th/help/plus/available-list.html" class="lang-switch" hreflang="th" lang="th">ไทย</a></li>
+      </ul>
+    </nav>
+  </header>
 
     <!-- Sidebar -->
     <aside class="sidebar">
@@ -131,6 +133,8 @@
 
     <script src="../js/main.js"></script>
     <script src="/JavaScript/site-config.js"></script>
+<script src="/JavaScript/viewport-fix.js"></script>
+<script src="/JavaScript/mobile-menu.js"></script>
 </body>
 
 </html>

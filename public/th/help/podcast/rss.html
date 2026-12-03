@@ -7,22 +7,24 @@
     <link rel="canonical" href="https://stnetradio.com/th/help/podcast/rss.html">
     <link rel="alternate" hreflang="en" href="https://stnetradio.com/help/">
     <link rel="icon" href="/img/fav.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/CSS/brand.css">
     <link rel="stylesheet" href="/help/css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="/th/" class="logo">STNET Radio</a>
-            <nav class="nav-links">
-                <a href="/th/" class="nav-link">หน้าหลัก</a>
-                <a href="/th/plus/" class="nav-link">SNR+</a>
-                <a href="/th/podcast/" class="nav-link">พอดคาสต์</a>
-                <a href="/th/help/" class="nav-link active" aria-current="page">ฝ่ายสนับสนุน</a>
-                <a href="/th/blog/" class="nav-link">บล็อก</a>
-                <a href="/help/" class="nav-link lang-switch" hreflang="en" lang="en">English</a>
-            </nav>
-        </div>
-    </header>
+    <header>
+    <a href="/th/" class="brand">STNET Radio</a>
+    <button id="hamburger-btn" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav>
+      <ul>
+        <li><a href="/th/">หน้าหลัก</a></li>
+        <li><a href="/th/plus/">SNR+</a></li>
+        <li><a href="/th/podcast/">พอดคาสต์</a></li>
+        <li><a href="/th/help/" aria-current="page">ฝ่ายสนับสนุน</a></li>
+        <li><a href="/th/blog/">บล็อก</a></li>
+        <li><a href="/help/" class="lang-switch" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </nav>
+  </header>
     <aside class="sidebar">
         <div class="sidebar-header"><div class="sidebar-title">ศูนย์ช่วยเหลือ</div></div>
         <nav>
@@ -68,5 +70,7 @@
     </footer>
     <script src="/help/js/main.js"></script>
     <script src="/JavaScript/site-config.js"></script>
+<script src="/JavaScript/viewport-fix.js"></script>
+<script src="/JavaScript/mobile-menu.js"></script>
 </body>
 </html>

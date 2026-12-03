@@ -108,7 +108,7 @@ header:hover {
   white-space: nowrap;
 }
 
-nav ul {
+header nav ul {
   display: flex;
   list-style: none;
   gap: clamp(0.6rem, 1.6vw, 1rem);
@@ -118,7 +118,7 @@ nav ul {
   align-items: center;
 }
 
-nav a {
+header nav a {
   text-decoration: none;
   color: #444;
   font-weight: 500;
@@ -130,13 +130,13 @@ nav a {
   white-space: nowrap;
 }
 
-nav a:hover,
-nav a[aria-current="page"] {
+header nav a:hover,
+header nav a[aria-current="page"] {
   color: #cc0000;
 }
 
 /* Minimal Dot Indicator on Hover */
-nav a::after {
+header nav a::after {
   content: '';
   position: absolute;
   width: 4px;
@@ -149,8 +149,8 @@ nav a::after {
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-nav a:hover::after,
-nav a[aria-current="page"]::after {
+header nav a:hover::after,
+header nav a[aria-current="page"]::after {
   transform: translateX(-50%) scale(1);
 }
 
@@ -204,7 +204,7 @@ nav a[aria-current="page"]::after {
   }
 
   /* Premium Full-Screen Overlay Menu */
-  nav {
+  header nav {
     position: fixed;
     top: 0;
     left: 0;
@@ -235,14 +235,14 @@ nav a[aria-current="page"]::after {
     border-top: none;
   }
 
-  nav ul {
+  header nav ul {
     flex-direction: column;
     align-items: center;
     gap: 2.5rem;
     width: 100%;
   }
 
-  nav a {
+  header nav a {
     font-family: "Chillax-Variable", "IBM Plex Sans Thai", sans-serif;
 
 
@@ -290,7 +290,7 @@ nav a[aria-current="page"]::after {
   }
 
   /* Hide the dot indicator on mobile for a cleaner look */
-  nav a::after {
+  header nav a::after {
     display: none;
   }
 
@@ -367,15 +367,15 @@ nav a[aria-current="page"]::after {
     color: #fff;
   }
 
-  nav a {
+  header nav a {
     color: #ccc;
   }
 
-  nav a:hover {
+  header nav a:hover {
     color: #fff;
   }
 
-  nav a::after {
+  header nav a::after {
     background: #ff3333;
   }
 
@@ -388,11 +388,11 @@ nav a[aria-current="page"]::after {
   }
 
   @media (max-width: 700px) {
-    nav {
+    header nav {
       background: rgba(0, 0, 0, 0.95);
     }
 
-    nav a {
+    header nav a {
       color: #fff;
     }
   }

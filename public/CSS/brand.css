@@ -37,7 +37,6 @@
 html {
   background-color: var(--bg, #ffffff);
   min-height: 100dvh;
-  height: 100%;
   width: 100%;
   margin: 0;
   padding: 0;
@@ -47,7 +46,6 @@ html {
 body {
   background-color: var(--bg, #ffffff);
   min-height: 100dvh;
-  height: 100%;
   width: 100%;
   margin: 0;
   padding: 0;

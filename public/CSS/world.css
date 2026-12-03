@@ -1,7 +1,7 @@
 /* STNET Worldwide company overview. Builds on brand.css + listing.css (theme variables, hero blobs). */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 a { color: inherit; text-decoration: none; }
-body { font-family: "Inter", "IBM Plex Sans Thai", sans-serif; background: var(--bg); color: var(--subtext); line-height: 1.6; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: hidden; }
+body { font-family: "Inter", "IBM Plex Sans Thai", sans-serif; background: var(--bg); color: var(--subtext); line-height: 1.6; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: clip; }
 main { flex: 1; }
 i.fa-solid { color: var(--red); }
 

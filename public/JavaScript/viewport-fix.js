@@ -11,12 +11,6 @@
         document.documentElement.style.setProperty('--vh', `${vh}px`);
         document.documentElement.style.setProperty('--vw', `${vw}px`);
 
-        // Force body and html to full height
-        document.documentElement.style.height = '100%';
-        document.documentElement.style.minHeight = `${vh}px`;
-        document.body.style.height = '100%';
-        document.body.style.minHeight = `${vh}px`;
-
         // Remove all margin and padding
         document.documentElement.style.margin = '0';
         document.documentElement.style.padding = '0';

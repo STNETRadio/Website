@@ -1,41 +1,36 @@
-// Simple script to handle navigation active states and mobile menu
+// Help Center: sidebar active state, header scroll effect, mobile sidebar toggle
 document.addEventListener('DOMContentLoaded', () => {
-    // Active Link Logic
-    const links = document.querySelectorAll('.nav-link');
-    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+    const norm = (p) => p.replace(/index\.html$/, '');
+    const here = norm(location.pathname);
 
-    links.forEach(link => {
-        const linkHref = link.getAttribute('href');
-        // Handle relative paths by checking if the href ends with the current filename
-        if (linkHref === currentPath || linkHref.endsWith('/' + currentPath)) {
-            link.classList.add('active');
-        } else {
-            link.classList.remove('active');
-        }
+    document.querySelectorAll('.sidebar .nav-link').forEach((link) => {
+        const target = norm(new URL(link.getAttribute('href'), location.href).pathname);
+        link.classList.toggle('active', target === here);
     });
 
-    // Mobile Menu Logic
+    const header = document.querySelector('.site-header');
+    if (header) {
+        const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+    }
+
     const sidebar = document.querySelector('.sidebar');
     if (sidebar) {
-        const mobileBtn = document.createElement('button');
-        mobileBtn.className = 'mobile-menu-btn';
-        mobileBtn.setAttribute('aria-label', 'Toggle Menu');
-        mobileBtn.innerHTML = '☰'; // Simple hamburger icon
-        document.body.appendChild(mobileBtn);
+        const btn = document.createElement('button');
+        btn.className = 'mobile-menu-btn';
+        btn.setAttribute('aria-label', 'Toggle Menu');
+        btn.textContent = '☰';
+        document.body.appendChild(btn);
 
-        mobileBtn.addEventListener('click', () => {
+        btn.addEventListener('click', () => {
             sidebar.classList.toggle('open');
-            mobileBtn.innerHTML = sidebar.classList.contains('open') ? '✕' : '☰';
+            btn.textContent = sidebar.classList.contains('open') ? '✕' : '☰';
         });
-
-        // Close sidebar when clicking outside on mobile
         document.addEventListener('click', (e) => {
-            if (window.innerWidth <= 768 &&
-                !sidebar.contains(e.target) &&
-                !mobileBtn.contains(e.target) &&
-                sidebar.classList.contains('open')) {
+            if (window.innerWidth <= 768 && !sidebar.contains(e.target) && !btn.contains(e.target) && sidebar.classList.contains('open')) {
                 sidebar.classList.remove('open');
-                mobileBtn.innerHTML = '☰';
+                btn.textContent = '☰';
             }
         });
     }

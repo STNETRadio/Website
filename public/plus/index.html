@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="force-dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>STNET Radio+ | Premium Audio</title>
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#000000">
 
     <link rel="icon" href="/img/fav.ico" type="image/x-icon">
 
@@ -26,13 +25,7 @@
     <style>
         /* CRITICAL: Inline to prevent flash of wrong background */
         :root {
-            --bg: #ffffff;
-        }
-
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #000000;
-            }
+            --bg: #000000;
         }
 
         html {
@@ -54,6 +47,7 @@
 
     <link rel="stylesheet" href="/CSS/brand.css">
   <link rel="stylesheet" href="/CSS/footer.css">
+    <link rel="stylesheet" href="/CSS/force-dark.css">
     <link rel="stylesheet" href="/CSS/plus/plus.css">
 <noscript><style>[data-animate],.fade-in-up,.fade-in,.slide-up{opacity:1!important;transform:none!important;animation:none!important}</style></noscript>
 </head>
@@ -73,7 +67,7 @@
                 <li><a href="/podcast/">Podcasts</a></li>
                 <li><a href="/help/">Support</a></li>
                 <li><a href="/blog/">Blog</a></li>
-                <li><a href="/th/plus/" class="lang-switch" hreflang="th" lang="th">ไทย</a></li>
+                <li class="nav-cta"><a href="/plus/join/" class="cta">Join SNR+</a></li>
             </ul>
         </nav>
     </header>
@@ -88,7 +82,7 @@
             <h2 class="fade-in-up delay-1">Experience<br>Everything.</h2>
             <p class="hero-desc fade-in-up delay-2">No Ads. Exclusive Content. Pure Audio.</p>
             <div class="fade-in-up delay-3">
-                <a href="#features" class="btn-solid">Start <span class="font-brand">STNET Radio+</span></a>
+                <a href="/plus/join/" class="btn-solid">Coming soon in 2027</a>
             </div>
         </div>
     </main>
@@ -120,7 +114,7 @@
                 <span>Service Update</span>
             </div>
             <p class="status-msg">
-                The STNET Radio+ trial service is coming to an end.
+                The STNET Radio+ trial has ended. Sign-ups are closed; current members keep access until their paid term ends.
             </p>
             <a href="/plus/service-update.html" class="link-arrow">Read the full notice &rarr;</a>
         </div>
@@ -171,10 +165,19 @@
     </div>
     <div class="footer-bottom">
       <p class="copyright">&copy; 2026 <span class="font-brand">STNET Radio</span>. All rights reserved.</p>
+      <div class="footer-right">
+      <details class="footer-lang" data-alt="/th/plus/" data-lang="en">
+        <summary aria-label="Language: English"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>English</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <ul>
+          <li><span aria-current="true" lang="en">English</span></li>
+          <li><a href="/th/plus/" hreflang="th" lang="th" data-set-lang="th">ไทย</a></li>
+        </ul>
+      </details>
       <p class="footer-legal">
         <a href="/Privacy-Policy/" class="st-link">Privacy Policy</a>
         <a href="/Terms-of-Service/" class="st-link">Terms of Service</a>
       </p>
+      </div>
     </div>
   </div>
   <div class="footer-mark" aria-hidden="true">STNET</div>
@@ -183,6 +186,7 @@
     <script src="/JavaScript/mobile-menu.js"></script>
     <script src="/JavaScript/scroll-animate.js"></script>
 <script src="/JavaScript/site-config.js"></script>
+<script src="/JavaScript/lang.js" defer></script>
 </body>
 
 </html>

@@ -1,0 +1,48 @@
+/* Force the dark (black + red) branding on a page regardless of the device theme.
+   Add class="force-dark" to <html>. Mirrors the prefers-color-scheme: dark rules
+   from brand.css / listing.css / footer.css. */
+html.force-dark {
+  color-scheme: dark;
+  --bg: #080808;
+  --bg-2: #111111;
+  --text: #f0f0f0;
+  --subtext: #909090;
+  --card-bg: rgba(22, 22, 24, 0.75);
+  --card-border: rgba(255, 255, 255, 0.07);
+  --card-hover-shadow: rgba(255, 0, 0, 0.22);
+  --filter-bg: rgba(8, 8, 8, 0.82);
+  --hero-gradient: linear-gradient(135deg, #1a0000 0%, #080808 50%, #100808 100%);
+}
+html.force-dark .brand { color: #fff; }
+html.force-dark header {
+  background: rgba(22, 22, 22, 0.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+}
+html.force-dark header:hover { background: rgba(30, 30, 30, 0.62) !important; }
+html.force-dark header:hover .brand { color: #fff; }
+html.force-dark header nav a,
+html.force-dark header:hover nav a { color: #e8e8e8; }
+html.force-dark header nav a:hover,
+html.force-dark header:hover nav a:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+html.force-dark header nav a[aria-current="page"],
+html.force-dark header:hover nav a[aria-current="page"] { color: #ff5a5a; background: rgba(255, 60, 60, 0.14); }
+html.force-dark header nav a.cta,
+html.force-dark header:hover nav a.cta { color: #fff; background: #ff0000; }
+html.force-dark header nav a.cta:hover { background: #cc0000; }
+html.force-dark #hamburger-btn { background: rgba(255, 255, 255, 0.1); }
+html.force-dark #hamburger-btn:hover,
+html.force-dark header.mobile-nav-open #hamburger-btn { background: rgba(255, 255, 255, 0.18); }
+html.force-dark #hamburger-btn span,
+html.force-dark header:hover #hamburger-btn span { background: #fff; }
+@media (min-width: 701px) {
+  html.force-dark header nav { border-left-color: rgba(255, 255, 255, 0.2); }
+}
+@media (max-width: 700px) {
+  html.force-dark header nav {
+    background: rgba(18, 18, 18, 0.98);
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.8);
+  }
+  html.force-dark header nav a[aria-current="page"]::before { background: #ff5a5a; }
+}

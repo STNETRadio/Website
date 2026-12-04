@@ -1,5 +1,5 @@
 /* Blog client. Clean permalinks: /blog/<slug> (EN) and /th/blog/<slug> (TH).
- * The static host rewrites /blog/:slug -> /blog/post.html (see public/_redirects). */
+ * The static host rewrites /blog/:slug -> /blog/_post/ (see public/_redirects). */
 (function () {
   var lang = document.documentElement.lang === 'th' ? 'th' : 'en';
   var base = lang === 'th' ? '/th/blog/' : '/blog/';
@@ -47,7 +47,7 @@
     var parts = location.pathname.replace(/\/+$/, '').split('/');
     var slug = decodeURIComponent(parts[parts.length - 1] || '');
     if (slug === 'index.html') { location.replace(base); return; }
-    if (!slug || slug === 'post.html') { postEl.innerHTML = '<p class="blog-empty">' + T.nf + '</p>'; return; }
+    if (!slug || slug === 'post.html' || slug === '_post') { postEl.innerHTML = '<p class="blog-empty">' + T.nf + '</p>'; return; }
     fetch(API + '/public/blog/' + encodeURIComponent(slug) + '?lang=' + lang)
       .then(function (r) { if (r.status === 404) { throw 404; } if (!r.ok) throw 0; return r.json(); })
       .then(function (p) {

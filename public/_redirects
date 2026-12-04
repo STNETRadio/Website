@@ -8,5 +8,5 @@
 /th/support/*   /th/help/:splat   301
 
 # Blog permalinks are clean paths (no query string, no .html): /blog/<slug>
-/blog/:slug     /blog/post.html     200
-/th/blog/:slug  /th/blog/post.html  200
+/blog/:slug     /blog/_post/     200
+/th/blog/:slug  /th/blog/_post/  200

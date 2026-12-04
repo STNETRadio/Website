@@ -591,3 +591,19 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
     [data-animate], .fade-in-up, .slide-up { opacity: 1; transform: none; animation: none; transition: none; }
 }
+
+/* Plus is always black + red, regardless of device theme */
+html.force-dark {
+    --bg: #000000;
+    --text: #ff3333;
+    --subtext: #b0b0c0;
+    --border: rgba(255, 50, 50, 0.12);
+    --status-bg: rgba(18, 18, 24, 0.7);
+    --status-hover-bg: #cc0000;
+    --card-glass: rgba(20, 20, 30, 0.6);
+    --card-glass-border: rgba(255, 255, 255, 0.08);
+    --glow-color: rgba(255, 0, 0, 0.06);
+    --glow-hero: rgba(255, 0, 0, 0.08);
+    --noise-opacity: 0.04;
+    --footer-gradient: linear-gradient(90deg, transparent, rgba(255, 60, 60, 0.25), transparent);
+}

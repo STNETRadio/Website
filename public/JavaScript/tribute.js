@@ -27,6 +27,13 @@
     year: '1932 – 2025'
   };
 
+  // Hide the standing Princess tribute (Thai home) while the Queen Mother tribute is shown.
+  var other = document.querySelector('.queen-tribute');
+  if (other) other.hidden = true;
+  var hide = document.createElement('style');
+  hide.textContent = '.queen-tribute{display:none!important}';
+  document.head.appendChild(hide);
+
   var css = document.createElement('link');
   css.rel = 'stylesheet'; css.href = '/CSS/tribute.css';
   document.head.appendChild(css);

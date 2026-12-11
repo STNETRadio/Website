@@ -1,0 +1,31 @@
+/* Queen Mother tribute (14–18 Dec 2026) — self-contained, dark, monochrome */
+.qm-tribute {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: calc(88px + env(safe-area-inset-top)) 16px 56px;
+  position: relative;
+  z-index: 2;
+}
+.qm-tribute figure { margin: 0 auto; max-width: 900px; width: 100%; }
+.qm-portrait-wrap {
+  max-width: 420px; margin: 0 auto; position: relative; overflow: hidden; isolation: isolate;
+}
+.qm-portrait {
+  display: block; width: 100%; height: auto; filter: grayscale(100%);
+  opacity: 0; transform: translateY(6px); animation: qmFade .9s cubic-bezier(.22,.61,.36,1) forwards;
+  -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 65%, transparent 100%);
+}
+.qm-tribute figcaption {
+  margin-top: 8px; display: flex; flex-direction: column; gap: 6px;
+  opacity: 0; animation: qmFade .8s cubic-bezier(.22,.61,.36,1) forwards 1s;
+}
+.qm-title { font-weight: 600; font-size: clamp(17px, 2.3vw, 22px); line-height: 1.5; }
+.qm-sub { font-size: clamp(14px, 2vw, 18px); opacity: .75; line-height: 1.5; }
+.qm-year { font-size: clamp(13px, 1.9vw, 16px); opacity: .45; margin-top: 4px; }
+@keyframes qmFade { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .qm-portrait, .qm-tribute figcaption { animation: none; opacity: 1; transform: none; }
+}

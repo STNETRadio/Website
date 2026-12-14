@@ -29,3 +29,4 @@
 @media (prefers-reduced-motion: reduce) {
   .qm-portrait, .qm-tribute figcaption { animation: none; opacity: 1; transform: none; }
 }
+.qm-portrait-wrap.qm-wide { max-width: 580px; }

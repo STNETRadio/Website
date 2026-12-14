@@ -25,11 +25,11 @@
     year: '1932 – 2025'
   };
 
-  // Hide the standing Princess tribute (Thai home) while the Queen Mother tribute is shown.
+  // Hide the standing Princess tribute (Thai home) and the hero while the Queen Mother tribute is shown.
   var other = document.querySelector('.queen-tribute');
   if (other) other.hidden = true;
   var hide = document.createElement('style');
-  hide.textContent = '.queen-tribute{display:none!important}';
+  hide.textContent = '.queen-tribute,.hero{display:none!important}'; // tribute takes the top of the page
   document.head.appendChild(hide);
 
   var css = document.createElement('link');

@@ -61,6 +61,7 @@
   <link rel="stylesheet" href="/CSS/brand.css" />
   <link rel="stylesheet" href="/CSS/index.css" />
   <link rel="stylesheet" href="/CSS/footer.css" />
+  <link rel="stylesheet" href="/CSS/home.css" />
 <noscript><style>[data-animate],.fade-in-up,.fade-in,.slide-up{opacity:1!important;transform:none!important;animation:none!important}</style></noscript>
 </head>
 
@@ -83,52 +84,48 @@
     </nav>
   </header>
 
-  <main>
+  <main class="home">
     <div id="site-notice" data-scope="site" data-lang="en" style="padding:96px 16px 0;position:relative;z-index:2"></div>
     <h1 id="home-title" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">STNET Radio</h1>
 
-    <div class="main-content">
-      <section class="grid-section" aria-labelledby="curated-listening-title">
-        <div class="text-block slide-in-left">
+    <section class="band band-dark" aria-labelledby="curated-listening-title">
+      <div class="band-wrap">
+        <div>
+          <p class="band-index">01</p>
           <h2 id="curated-listening-title">Curated Listening</h2>
-          <p>
-            <span class="font-brand">STNET Radio</span> is built around storytelling. Discover original podcasts,
-            thoughtful conversations, personal stories, and history through the <strong><span class="font-brand">STNET Radio</span> RSS</strong> network.
-          </p>
-          <a href="/podcast/" class="btn-solid">Explore All Podcasts</a>
+          <p class="lead"><span class="font-brand">STNET Radio</span> is built around storytelling. Discover original podcasts, thoughtful conversations, personal stories, and history through the <strong><span class="font-brand">STNET Radio</span> RSS</strong> network.</p>
+          <a href="/podcast/" class="h-btn">Explore all podcasts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-
-        <div class="card tilt-card slide-in-right">
-          <h3>Popular Now</h3>
-          <div class="podcast-feature">
-            <span class="podcast-title">Personal Stories &amp; History</span>
-            <span class="thai-title">Great storytelling. Engaging conversations.</span>
-          </div>
-          <p>Explore some of STNET Radio's most loved formats, from personal experiences to fascinating stories from the past.</p>
-        </div>
-      </section>
-
-      <section class="grid-section reverse-mobile" aria-labelledby="plus-title">
-        <div class="card red-border tilt-card slide-in-left">
-          <h3>STNET Radio<span class="plus-sign">+</span></h3>
-          <p>Unlock a more complete listening experience.</p>
-          <ul class="plus-features">
-            <li>Ad-free listening</li>
-            <li>Bonus and special episodes</li>
-            <li>Exclusive content</li>
-          </ul>
-          <div class="platforms">
-            <span>Available through supported podcast platforms</span>
+        <div class="band-visual">
+          <div class="player">
+            <span class="player-tag">Popular now</span>
+            <h3>Personal Stories &amp; History</h3>
+            <p class="player-sub">Great storytelling. Engaging conversations.</p>
+            <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p>Explore some of STNET Radio's most loved formats, from personal experiences to fascinating stories from the past.</p>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="text-block slide-in-right">
+    <section class="band band-red band-flip" aria-labelledby="plus-title">
+      <div class="band-wrap">
+        <div>
+          <p class="band-index">02</p>
           <h2 id="plus-title">Premium Experience</h2>
-          <p>For listeners who want more, discover <strong><span class="font-brand">STNET Radio+</span></strong> and its expanded listening experience.</p>
-          <a href="/plus/" class="btn-solid">Discover <span class="font-brand">STNET Radio+</span></a>
+          <p class="lead">For listeners who want more, discover <strong><span class="font-brand">STNET Radio+</span></strong> and its expanded listening experience.</p>
+          <a href="/plus/" class="h-btn">Discover STNET Radio+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-      </section>
-    </div>
+        <div class="band-visual">
+          <div class="plus-card">
+            <h3>STNET Radio<span class="plus-sign">+</span></h3>
+            <p>Unlock a more complete listening experience.</p>
+            <ul><li>Ad-free listening</li><li>Bonus and special episodes</li><li>Exclusive content</li></ul>
+            <p class="platforms">Available through supported podcast platforms</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>

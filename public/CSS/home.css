@@ -1,0 +1,80 @@
+/* Home page redesign — two full-bleed bands (black / red), one idea each.
+   Fixed colours on purpose: the page reads the same in light and dark mode. */
+.home { --h-red: #ff0000; --h-ink: #0a0a0a; --h-paper: #fff; --h-mute: rgba(255,255,255,.68);
+  --h-ease: cubic-bezier(.22,.61,.36,1); }
+#site-notice:empty { display: none; }
+.band { position: relative; width: 100%; color: #fff; padding: clamp(112px, 16vh, 168px) 0 clamp(72px, 12vh, 128px);
+  min-height: min(100svh, 900px); display: flex; align-items: center; overflow: hidden; }
+.band-dark { background: var(--h-ink); }
+.band-red { background: var(--h-red); }
+.band + .band { padding-top: clamp(72px, 12vh, 128px); }
+.band-wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px);
+  display: grid; grid-template-columns: 1fr; gap: clamp(40px, 7vw, 96px); align-items: center; }
+@media (min-width: 900px) {
+  .band-wrap { grid-template-columns: 1.05fr .95fr; }
+  .band-flip .band-visual { order: -1; }
+}
+.band-index { font: 600 .85rem/1 "Inter","IBM Plex Sans Thai",sans-serif; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--h-red); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 12px; }
+.band-index::after { content: ""; width: 48px; height: 2px; background: currentColor; }
+.band-red .band-index { color: #fff; }
+.band h2 { font-family: "Chillax-Variable","IBM Plex Sans Thai",sans-serif; font-weight: 700; color: #fff;
+  font-size: clamp(2.6rem, 6.4vw, 5.2rem); line-height: .98; letter-spacing: -.025em; text-transform: uppercase; margin: 0 0 1.75rem; }
+.band p.lead { font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.6; font-weight: 400; color: var(--h-mute); max-width: 34em; margin: 0 0 2.25rem; }
+.band p.lead strong { color: #fff; font-weight: 600; }
+.band-red p.lead { color: rgba(255,255,255,.88); }
+.band .font-brand { font-family: "Chillax-Variable",sans-serif; font-weight: 600; }
+
+.h-btn { display: inline-flex; align-items: center; gap: 12px; padding: 1rem 1.75rem; border-radius: 999px; text-decoration: none;
+  font: 600 .95rem/1 "Inter","IBM Plex Sans Thai",sans-serif; letter-spacing: .06em; text-transform: uppercase;
+  background: var(--h-red); color: #fff; border: 2px solid var(--h-red);
+  transition: transform .25s var(--h-ease), background .25s, color .25s, box-shadow .25s; }
+.h-btn svg { width: 18px; height: 18px; transition: transform .25s var(--h-ease); }
+.h-btn:hover { transform: translateY(-2px); background: #fff; color: var(--h-red); border-color: #fff; }
+.h-btn:hover svg { transform: translateX(4px); }
+.h-btn:active { transform: translateY(0) scale(.98); }
+.band-red .h-btn { background: #fff; color: var(--h-red); border-color: #fff; }
+.band-red .h-btn:hover { background: var(--h-ink); color: #fff; border-color: var(--h-ink); }
+.h-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* Visual 1 — a "now playing" card with a live equalizer */
+.player { background: #141414; border: 1px solid #2a2a2a; border-radius: 28px; padding: clamp(24px, 3.5vw, 40px);
+  transition: transform .3s var(--h-ease), border-color .3s; }
+.player:hover { transform: translateY(-2px); border-color: var(--h-red); }
+.player-tag { display: inline-flex; align-items: center; gap: 8px; font: 600 .75rem/1 "Inter",sans-serif; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--h-red); }
+.player-tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--h-red); animation: hPulse 1.6s ease-in-out infinite; }
+.player h3 { font-family: "Chillax-Variable","IBM Plex Sans Thai",sans-serif; font-weight: 600; color: #fff;
+  font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.1; margin: 1rem 0 .5rem; }
+.player .player-sub { color: #fff; font-size: 1.1rem; font-weight: 500; margin-bottom: 2rem; }
+.eq { display: flex; align-items: flex-end; gap: 5px; height: 96px; margin-bottom: 1.75rem; }
+.eq i { flex: 1; min-width: 0; background: var(--h-red); border-radius: 3px; height: 30%; transform-origin: bottom;
+  animation: hEq 3s ease-in-out infinite; }
+.eq i:nth-child(3n) { animation-duration: 2.6s; } .eq i:nth-child(3n+1) { animation-duration: 3.4s; }
+.eq i:nth-child(2n) { animation-delay: -.7s; } .eq i:nth-child(5n) { animation-delay: -1.5s; opacity: .6; }
+.eq i:nth-child(7n) { animation-delay: -2.1s; }
+.player:hover .eq i { animation-play-state: paused; }
+.player p { color: var(--h-mute); font-size: 1rem; line-height: 1.6; margin: 0; }
+@keyframes hEq { 0%,100% { height: 22%; } 50% { height: 100%; } }
+@keyframes hPulse { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+
+/* Visual 2 — the Plus membership card */
+.plus-card { background: #fff; color: var(--h-ink); border-radius: 28px; padding: clamp(24px, 3.5vw, 40px);
+  transition: transform .3s var(--h-ease), box-shadow .3s; box-shadow: 0 24px 60px rgba(0,0,0,.25); }
+.plus-card:hover { transform: translateY(-2px); box-shadow: 0 30px 70px rgba(0,0,0,.32); }
+.plus-card h3 { font-family: "Chillax-Variable",sans-serif; font-weight: 700; color: var(--h-red); font-size: clamp(2rem, 3.6vw, 2.8rem); margin: 0 0 .5rem; }
+.plus-card h3 .plus-sign { color: var(--h-ink); }
+.plus-card > p { color: #444; font-size: 1.05rem; margin: 0 0 1.5rem; }
+.plus-card ul { list-style: none; border-top: 1px solid #e6e6e6; }
+.plus-card li { display: flex; align-items: center; gap: 14px; padding: 1rem 0; border-bottom: 1px solid #e6e6e6; font-weight: 600; font-size: 1.05rem; }
+.plus-card li::before { content: ""; flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--h-red)
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat; }
+.plus-card .platforms { margin: 1.5rem 0 0; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: #777; }
+
+@media (max-width: 899px) { .band { min-height: 0; } .h-btn { width: 100%; justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .eq i, .player-tag::before { animation: none; } .eq i { height: 60%; } .player, .plus-card, .h-btn { transition: none; } }
+
+/* Thai has no case and breaks with tracking: keep it natural */
+:lang(th) .player-tag, :lang(th) .band-index, :lang(th) .h-btn, :lang(th) .plus-card .platforms,
+:lang(th) .band h2 { letter-spacing: 0; text-transform: none; }
+:lang(th) .band h2 { line-height: 1.15; }

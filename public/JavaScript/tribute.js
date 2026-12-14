@@ -1,13 +1,13 @@
 /* Royal tributes on the TH and EN home pages. Shown only inside their window
  * (Thailand time, UTC+7); outside every window nothing is rendered and the hero shows.
- *   queen    — Queen Mother, 14–18 Dec 2026
+ *   queen    — Queen Mother, 14–23 Dec 2026
  *   princess — Princess Bajrakitiyabha, 26 Jan – 9 Feb 2027
  * Preview any time with ?tribute=queen or ?tribute=princess (?tribute=1 = queen). */
 (function () {
   var TH = document.documentElement.lang === 'th' || /^\/th(\/|$)/.test(location.pathname);
   var TRIBUTES = {
     queen: {
-      start: '2026-12-14T00:00:00+07:00', end: '2026-12-19T00:00:00+07:00', // exclusive
+      start: '2026-12-14T00:00:00+07:00', end: '2026-12-24T00:00:00+07:00', // exclusive
       img: '/img/queen-sirikit.png', wide: false,
       th: {
         alt: 'สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง',

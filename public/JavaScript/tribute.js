@@ -28,17 +28,17 @@
       start: '2027-01-26T00:00:00+07:00', end: '2027-02-10T00:00:00+07:00',
       img: '/img/Bajrakitiyabha-Princess-Rajasarini-Siribajra.jpg', wide: true,
       th: {
-        alt: 'สมเด็จพระเจ้าลูกเธอ เจ้าฟ้าพัชรกิติยาภา นเรนทิราเทพยวดี กรมหลวงราชสาริณีสิริพัชร มหาวัชรราชธิดา',
+        alt: 'สมเด็จพระเจ้าลูกเธอ เจ้าฟ้าพัชรกิติยาภา นเรนทิราเทพยวดี กรมพระราชสาริณีสิริพัชร มหาวัชรราชธิดา',
         lines: [['sub', 'น้อมรำลึกในพระมหากรุณาธิคุณ'],
-          ['title', 'สมเด็จพระเจ้าลูกเธอ เจ้าฟ้าพัชรกิติยาภา'], ['title', 'นเรนทิราเทพยวดี กรมหลวงราชสาริณีสิริพัชร'], ['title', 'มหาวัชรราชธิดา'],
+          ['title', 'สมเด็จพระเจ้าลูกเธอ เจ้าฟ้าพัชรกิติยาภา'], ['title', 'นเรนทิราเทพยวดี กรมพระราชสาริณีสิริพัชร'], ['title', 'มหาวัชรราชธิดา'],
           ['sub', 'สำนึกในพระมหากรุณาธิคุณอันหาที่สุดมิได้'],
           ['sub', 'ด้วยเกล้าด้วยกระหม่อมข้าพระพุทธเจ้า ผู้สร้างสรรค์ผลงาน และพนักงาน เอสทีเน็ตเรดิโอ ประเทศไทย'],
           ['year', '๒๕๒๑ - ๒๕๖๙']]
       },
       en: {
-        alt: 'Her Royal Highness Princess Bajrakitiyabha Narendira Debyavati, Krom Luang Rajasarini Sribajra',
+        alt: 'Bajrakitiyabha, Princess Rajasarini Siribajra',
         lines: [['sub', 'In grateful remembrance of the boundless graciousness of'],
-          ['title', 'Princess Bajrakitiyabha Narendira Debyavati'], ['title', 'Krom Luang Rajasarini Sribajra, Mahavajrarajadhita'],
+          ['title', 'Bajrakitiyabha,'], ['title', 'Princess Rajasarini Siribajra'],
           ['sub', 'With the deepest respect, the creators and staff of STNET Radio'],
           ['year', '1978 – 2026']]
       }
